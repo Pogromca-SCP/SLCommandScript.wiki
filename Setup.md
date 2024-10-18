@@ -44,7 +44,7 @@ To execute a script open your target console and input the name of your script w
 To remove a script delete associated file or change its file extension. Removal might break other scripts if they were relying on removed script so always perform removals with caution.
 
 ## Creating event handlers
-Scripts put in `events` folder are registered as event handlers. Those scripts are executed automatically by server when an appropriate in-game event occurs. They cannot be accessed from any console. The name of your script must match the name of the event you want to handle. Optional `On` prefix is also allowed if preferable. [TODO: LIST OF EVENTS]
+Scripts put in `events` folder are registered as event handlers. Those scripts are executed automatically by server when an appropriate in-game event occurs. They cannot be accessed from any console or script. The name of your script must match the name of the event you want to handle. Optional `On` prefix is also allowed if preferable. [TODO: LIST OF EVENTS]
 
 ## Plugin configuration
 [TODO: EXPLAIN CONFIGS]
