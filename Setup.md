@@ -18,7 +18,7 @@ Once you start your server with plugin installed you should see `SLCommandScript
 - `pluginConfig.yml`
 - `scriptsLoaderConfig.yml`
 
-Files with `*.yml` extension store plugin configuration. You can find more details about configuration in section below. The `scripts` folder is the place when server scripts are stored. By default it should contain 4 sub-directories. Scripts put in each folder will be registered to different consoles:
+Files with `*.yml` extension store plugin configuration. You can find more details about configuration in section below. The `scripts` folder is the place where server scripts should be placed. By default it should contain 4 sub-directories. Scripts put in each folder will be registered to different consoles:
 - `client` -> Client in-game console
 - `events` -> Scripts from this folder are used for events handling
 - `ra` -> RemoteAdmin console
