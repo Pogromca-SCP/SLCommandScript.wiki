@@ -28,9 +28,6 @@ Files with `*.yml` extension store plugin configuration. You can find more detai
 
 ## Creating scripts
 To add new script create a file with `*.slcs` extension in a folder of your choosing. Once the file is created the plugin will attempt to register your new script to appropriate console. Your script won't be registered if a command with identical name or alias already exists, so you should always check commands in your target console before adding new scripts.
-> [!NOTE]
-> Script names are case insensitive.
-
 > [!TIP]
 > If your script's name is already taken, simply rename the file. The plugin will detect name change and try to register script with updated name. No server restarts needed.
 
@@ -38,10 +35,13 @@ To add new script create a file with `*.slcs` extension in a folder of your choo
 > RemoteAdmin suggestions won't show new scripts until next round restart.
 
 To execute a script open your target console and input the name of your script without file extension. For example if you want to run a script `test.slcs` located in `ra` folder you need to open RemoteAdmin console and type `test`.
+> [!NOTE]
+> Script names are case insensitive. `test` gives the same results as `TeSt`.
+
 > [!TIP]
 > Client console also requires a dot prefix added to every script command. (ex. you should use `.test` instead of `test`)
 
-To remove a script delete associated file or change its file extension. Removal might break other scripts if they were relying on removed script so always remove them with caution.
+To remove a script delete associated file or change its file extension. Removal might break other scripts if they were relying on removed script so always perform removals with caution.
 
 ## Creating event handlers
 Scripts put in `events` folder are registered as event handlers. Those scripts are executed automatically by server when an appropriate in-game event occurs. They cannot be accessed from any console. The name of your script must match the name of the event you want to handle. Optional `On` prefix is also allowed if preferable. [TODO: LIST OF EVENTS]
