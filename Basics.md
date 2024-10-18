@@ -72,7 +72,7 @@ forceclass @a\[alive\] Scp173
 ```
 
 ## Scripts as commands
-One of core principles of SLCS is that every script is a command. Every script can be used as a command in console or in other script. Scripts can also take arguments just like normal commands. To use an argument value in your script type `$(X)` where `X` is the index number of argument you want to use. Trying to use an argument that doesn't exist or isn't provided will result in paring error.
+One of core principles of SLCS is that every script is a command. Every script can be used as a command in console or in other script. Scripts can also take arguments just like normal commands. To use an argument value in your script type `$(X)` where `X` is the index number of argument you want to use. Trying to use an argument that doesn't exist or isn't provided will result in parsing error.
 ```
 bc $(1) In$(2)fix
 ```
