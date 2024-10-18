@@ -16,6 +16,14 @@ at return.slcs:3
 at call.slcs:2
 ```
 
+```
+[[tf2 if help] if help]
+```
+```
+Command 'tf2' was not found
+in if branch expression
+at bad.slcs:1
+```
 ## Language errors
 
 ## FileScriptsLoader errors
