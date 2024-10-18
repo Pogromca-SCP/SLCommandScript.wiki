@@ -1,6 +1,6 @@
 # Scripting basics
 ## Editing scripts
-You can edit your scripts in any text editor. Pick whatever you're most comfortable with. Changes in script can be tested immediately after saving, no reloading is necessary.
+You can edit your scripts in any text editor. Pick whatever you're most comfortable with. Script changes can be tested immediately after saving, no reloading is necessary.
 
 ## Basic syntax overview
 Every script is a collection of expressions. Just like commands every expression can succeed or fail. Your script will parse and execute expressions in order until an expression fails (parsing errors also count as expression failure) or there's no more expressions left. There are only two types of expressions: commands and directives.
@@ -33,6 +33,9 @@ The only difference between these two approaches is that inside directives langu
 ```
 [bc 5 \if backslash is missing then a parsing error occurs ]
 ```
+> [!NOTE]
+> Since square brackets are used to define directive expressions they always must be prefixed by a backslash when used as command arguments.
+
 Comments can be added to your script for documentation purposes or for fun. They are ignored by the language. To start a comment place a `#` symbol after a whitespace or at the beggining of a line. 
 ```
 # This is a comment
@@ -62,11 +65,27 @@ forceclass @a Scp173
 # or
 [forceclass @a Scp173]
 
-# Square brackets must be prefixed with backslash since square brackets are used to define directive expressions
+# Square brackets must be prefixed with backslashes
 forceclass @a\[alive\] Scp173
 # or
 [forceclass @a\[alive\] Scp173]
 ```
 
 ## Scripts as commands
-## Expressions injection
+One of core principles of SLCS is that every script is a command. Every script can be used as a command in console or in other script. Scripts can also take arguments just like normal commands. To use an argument value in your script type `$(X)` where `X` is the index number of argument you wan to use. Trying to use an argument that doesn't exist or isn't provided will result in paring error.
+```
+bc $(1) In$(2)fix
+```
+Yes, the arguments indexes start from 1. The index 0 is reserved for script name which can be used for recursive script calls that won't break after script file rename.
+```
+# This script will call itself and fail on second call due to a missing argument.
+bc 3 $(1)
+$(0)
+```
+> [!NOTE]
+> Event handlers cannot be called from any console or script but they still receive arguments. Recursion using argument 0 is not possible.
+
+Another funny trick with arguments is possible due to consoles using only spaces as command arguments separators when SLCS language also suppports tab separators. Yup, entire expressions can be injected with arguments when tabs are used for separation in console. To avoid making arguments too overpowered and for security reasons the following language elements cannot be injected with arguments:
+- line extensions
+- comments and guards
+- script arguments (variables still can be injected)
