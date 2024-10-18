@@ -29,7 +29,7 @@ Files with `*.yml` extension store plugin configuration. You can find more detai
 ## Creating scripts
 To add new script create a file with `*.slcs` extension in a folder of your choosing. Once the file is created the plugin will attempt to register your new script to appropriate console. Your script won't be registered if a command with identical name or alias already exists, so you should always check commands in your target console before adding new scripts. 
 > [!TIP]
-> If your script's name is already taken, simply rename the file. The plugin will detect name change and try to register script with updated name. No server restarts required.
+> If your script's name is already taken, simply rename the file. The plugin will detect name change and try to register script with updated name. No server restarts needed.
 
 > [!WARNING]
 > RemoteAdmin suggestions won't show new scripts until next round restart.
