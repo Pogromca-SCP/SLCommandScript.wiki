@@ -86,6 +86,6 @@ $(0)
 > Event handlers cannot be called from any console or script but they still receive arguments. Recursion using argument 0 is not possible.
 
 Another funny trick with arguments is possible due to consoles using only spaces as command arguments separators when SLCS language also suppports tab separators. Yup, entire expressions can be injected with arguments when tabs are used for separation in console. To avoid making arguments too overpowered and for security reasons the following language elements cannot be injected with arguments:
-- line extensions
+- line extensions (they're not needed anyway since the entire argument is processed as a single line)
 - comments and guards
 - script arguments (variables still can be injected)
