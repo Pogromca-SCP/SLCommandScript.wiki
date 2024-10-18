@@ -12,6 +12,7 @@ This part of documentation covers plugin installation, configuration, scripts cr
 
 ### [User setup](./Setup)
 ### [Scripting basics](./Basics)
+### [Error explanations](./Errors)
 
 ## Documentation for developers
 [COMING SOON]
