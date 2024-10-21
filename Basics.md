@@ -2,7 +2,8 @@
 ## Editing scripts
 You can edit your scripts in any text editor. Pick whatever you're most comfortable with. Script changes can be tested immediately after saving, no reloading is necessary.
 
-## Basic syntax overview
+## Language syntax overview
+### Expressions
 Every script is a collection of expressions. Just like commands every expression can succeed or fail. Your script will parse and execute expressions in order until an expression fails (parsing errors also count as expression failure) or there's no more expressions left. There are only two types of expressions: commands and directives.
 
 Command expressions are easy to use since they follow the same syntax rules as standard in-game console commands. 
@@ -35,7 +36,7 @@ The only difference between these two approaches is that inside directives langu
 ```
 > [!NOTE]
 > Since square brackets are used to define directive expressions they always must be prefixed by a backslash when used as command arguments.
-
+### Comments
 Comments can be added to your script for documentation purposes or for fun. They are ignored by the language. To start a comment place a `#` symbol after a whitespace or at the beggining of a line. 
 ```
 # This is a comment
@@ -69,6 +70,41 @@ forceclass @a Scp173
 forceclass @a\[alive\] Scp173
 # or
 [forceclass @a\[alive\] Scp173]
+```
+### Guards
+Guards are specialized comments which control interpreter behavior for current script. They're constructed out of special symbol at the begining of a comment and a collection of setting values. Changes made by guards are applied until the end of the script or new guard of the same type is encountered. Guards without any values restore default behavior.
+> [!NOTE]
+> Guard setting values are case insensitive. `NOClip` gives the same results as `noClip`.
+
+Permission guards are started with `!`. They control what permissions command sender must have to execute the following expressions. By default the script does not perform permissions validation since most of in-game levels have proper verification but plugin commands may provide varying levels of security. Permission guards allow you to properly secure certain parts of your script and prevent privilege escalation attacks.
+> [!NOTE]
+> Depending on plugin configuration permission guards can use different permission systems for verification.
+```
+# Permission guards
+# Expressions won't be executed if sender doesn't have ALL permissions listed in permission guard
+bc 2 Visible to anyone #! Noclip
+bc 2 Visible to Noclip users #! ServerConsoleCommands
+bc 2 Visible to Command users
+#! Noclip ServerConsoleCommands
+bc 2 Visible to Noclip & Commands users
+#!
+bc 2 Visible to anyone
+```
+Scope guards are started with `?`. They control what elements of console hierarchy should be included in command searches. By default the script uses full console hierarchy when looking up commands to use. When a command expression is encountered the interpreter checks if a command with matching name or alias exists on next console available in scope. If nothing is found the console is ignored. This step is repeated until the end of consoles hierarchy is reached (parsing error) or until an existing command is found (command is executed). Full console hierarchy is visualized below.
+```mermaid
+graph TD
+RemoteAdmin --> Console
+Console --> GameConsole
+```
+```
+# Let's assume we have a script named `bc` located in `server` folder
+# By default Broadcast command from RemoteAdmin will override all `bc` calls
+bc 2 This makes broadcast
+# With scope guard we can change console hierarchy scope to execute our script
+# When we're done we can return to default commands scope
+#? Console
+bc Run my script #?
+bc 2 We're done
 ```
 
 ## Scripts as commands
