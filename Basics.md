@@ -71,11 +71,11 @@ forceclass @a\[alive\] Scp173
 # or
 [forceclass @a\[alive\] Scp173]
 ```
-### Guards
+## Guards
 Guards are specialized comments which control interpreter behavior for current script. They're constructed out of special symbol at the begining of a comment and a collection of setting values. Changes made by guards are applied until the end of the script or new guard of the same type is encountered. Guards without any values restore default behavior.
 > [!NOTE]
 > Guard setting values are case insensitive. `NOClip` gives the same results as `noClip`.
-
+### Permission guards
 Permission guards are started with `!`. They control what permissions command sender must have to execute the following expressions. By default the script does not perform permissions validation since most of in-game levels have proper verification but plugin commands may provide varying levels of security. Permission guards allow you to properly secure certain parts of your script and prevent privilege escalation attacks.
 > [!NOTE]
 > Depending on plugin configuration permission guards can use different permission systems for verification.
@@ -90,6 +90,7 @@ bc 2 Visible to Noclip & Commands users
 #!
 bc 2 Visible to anyone
 ```
+### Scope guards
 Scope guards are started with `?`. They control what elements of console hierarchy should be included in command searches. By default the script uses full console hierarchy when looking up commands to use. When a command expression is encountered the interpreter checks if a command with matching name or alias exists on next console available in scope. If nothing is found the console is ignored. This step is repeated until the end of consoles hierarchy is reached (parsing error) or until an existing command is found (command is executed). Full console hierarchy is visualized below.
 ```mermaid
 graph TD
@@ -101,10 +102,45 @@ Console --> GameConsole
 # By default Broadcast command from RemoteAdmin will override all `bc` calls
 bc 2 This makes broadcast
 # With scope guard we can change console hierarchy scope to execute our script
+# Scope guard only limits console hierarchy scope to listed consoles, lookout order is not changed
 # When we're done we can return to default commands scope
 #? Console
 bc Run my script #?
 bc 2 We're done
+```
+## Directives
+Directives allow you to construct more advanced expressions with language keywords.
+> [!NOTE]
+> Keywords are case insensitive. `foreach` gives the same results as `FOREACH`.
+### Sequences
+Sequence directive executes all inner expressions in order until directive end is reached or a failure occurs. Its main purpose is to easily inject more complex expressions into other directives.
+```
+[<expr> | <expr> | ...]
+```
+
+### Conditionals
+```
+[<expr> if <cond>]
+[<cond> else <expr>]
+[<expr> if <cond> else <expr>]
+```
+
+### Delays
+```
+[<expr> delayby <num>]
+[<expr> delayby <num> <name>]
+```
+### Foreach loops
+```
+[<expr> foreach <name>]
+```
+
+### Forrandom loops
+```
+[<expr> forrandom <name>]
+[<expr> forrandom <name> <num_or_perc>]
+[<expr> forrandom <name> else <expr>]
+[<expr> forrandom <name> <num_or_perc> else <expr>]
 ```
 
 ## Scripts as commands
