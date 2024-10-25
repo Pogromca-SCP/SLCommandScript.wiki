@@ -130,10 +130,12 @@ Conditional directive works similarly to `if/else` constructions in other langua
 > [!WARNING]
 > Parsing errors, even in condition expression will always fail the directive.
 ```
+# help command never fails so it can be used as a condition that always succeeds
+
 # Condition is always on the right side of if keyword
 [bc 3 Condition succeeded! if help ]
 
-# But also always on the left side of `else` keyword
+# But also always on the left side of else keyword
 [help else bc 3 Condition failed!]
 
 # Handling both scenarios in single expression is also possible
