@@ -59,6 +59,7 @@ bc 3 test \
 # This is also a multi \
 line comment
 ```
+### Borrowed syntax
 One of the coolest feautures of SLCS is that it can seamlessly borrow syntax extensions from other installed plugins. If your server has plugins extending command syntax in consoles then those syntax extensions are also available for use in your scripts. The following examples were created with [Axwabo.CommandSystem](https://github.com/Axwabo/CommandSystem) plugin installed.
 ```
 # @a is a custom selector provided by Axwabo's plugin
@@ -113,22 +114,43 @@ Directives allow you to construct more advanced expressions with language keywor
 > [!NOTE]
 > Keywords are case insensitive. `foreach` gives the same results as `FOREACH`.
 ### Sequences
-Sequence directive executes all inner expressions in order until directive end is reached or a failure occurs. Its main purpose is to easily inject more complex expressions into other directives.
+Sequence directive is a collection of expressions separated with `|`. The directive executes all inner expressions in order, until directive end is reached (success) or a failure occurs (fail). Its main purpose is to easily inject more complex expressions into other directives.
 ```
-[<expr> | <expr> | ...]
+# Traditional approach with multiple expressions
+bc 3 Hello world
+cassie hello
+forcestart
+
+# Same functionality in a single expressions
+[bc 3 Hello world | cassie hello | forcestart]
 ```
 
 ### Conditionals
+Conditional directive works similarly to `if/else` constructions in other languages. The condition expression is executed first and depending on its output, other inner expression is executed. `if` keyword is used to define an expression executed when condition succeeds and `else` defines expression executed when condition fails. Condition expression failure does not cause directive failure, but fails of other inner expressions do!
+> [!WARNING]
+> Parsing errors, even in condition expression will always fail the directive.
 ```
-[<expr> if <cond>]
-[<cond> else <expr>]
-[<expr> if <cond> else <expr>]
+# Condition is always on the right side of if keyword
+[bc 3 Condition succeeded! if help ]
+
+# But also always on the left side of `else` keyword
+[help else bc 3 Condition failed!]
+
+# Handling both scenarios in single expression is also possible
+[bc 3 Condition succeeded! if help else bc 3 Condition failed!]
 ```
 
 ### Delays
+To create a delay directive, add `delayby` keyword after your expression and type a number which will represent expression delay in milliseconds. Optionally you can also add a name for your expression to easily identify errors in log files. The directive starts an asynchronous operation which will wait for specified duration of time and then execute its inner expression. The directive succeeds immediately, so any errors which occured during wait time or inner expression execution are saved to server logs instead of standard output. If delay directive is named, its name will be added to prefix in error logs. If the specified time is below 1, the directive is executed as a standard directive without keywords instead.
 ```
-[<expr> delayby <num>]
-[<expr> delayby <num> <name>]
+# Works the same way as [bc 3 test]
+[bc 3 test delayby 0]
+
+# Executes after 5 seconds
+[bc 3 Executed after 5 seconds delayby 5000]
+
+# Named version
+[bc 3 Executed after 5 seconds delayby 5000 DelayExample]
 ```
 ### Foreach loops
 ```
