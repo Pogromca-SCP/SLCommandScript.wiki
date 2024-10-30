@@ -157,7 +157,7 @@ To create a delay directive, add `delayby` keyword after your expression and typ
 [bc 3 Executed after 5 seconds delayby 5000 DelayExample]
 ```
 ### Foreach loops
-Foreach loop can be used to iterate on entire iterable object. Follow your expression with `foreach` keyword and [iterable object provider name](../Iterables). Inner expression can use variables to access iterated object's properties.
+Foreach loop can be used to iterate on entire iterable object. Follow your expression with `foreach` keyword and [iterable object provider name](./Iterables). Inner expression can use variables to access iterated object's properties.
 ```
 [forceclass $(id) Scp173 foreach player]
 ```
