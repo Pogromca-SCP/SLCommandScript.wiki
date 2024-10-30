@@ -162,11 +162,25 @@ Foreach loop can be used to iterate on entire iterable object. Follow your expre
 [forceclass $(id) Scp173 foreach player]
 ```
 ### Forrandom loops
+Forrandom loop is similar to foreach loop but the order of iterated elements is randomized. By default only a single element is used but that behavior can be adjusted with limit number or percentage (loop will still end when the last element is reached). Additional expression can be added with `else` keyword to define alternative behavior for other elements.
 ```
-[<expr> forrandom <name>]
-[<expr> forrandom <name> <num_or_perc>]
-[<expr> forrandom <name> else <expr>]
-[<expr> forrandom <name> <num_or_perc> else <expr>]
+# Forceclasses a random player
+[forceclass $(id) Scp173 forrandom player]
+
+# Forceclasses 10 random players to Scp173 (will affect all players if there are only <=10 players on the server)
+[forceclass $(id) Scp173 forrandom player 10]
+
+# Forceclasses randomly selected 10% of currently connected players
+[forceclass $(id) Scp173 forrandom player 10%]
+
+# Forceclasses a random player to Scp173 and all other players to ClassD.
+[forceclass $(id) Scp173 forrandom player else forceclass $(id) ClassD]
+
+# Forceclasses 10 random players to Scp173 and all other players to ClassD (no class d will be made if there are only 10 players or less).
+[forceclass $(id) Scp173 forrandom player 10 else forceclass $(id) ClassD]
+
+# Forceclasses randomly selected 10% of currently connected players to Scp173 and the remaining 90% to ClassD.
+[forceclass $(id) Scp173 forrandom player 10% else forceclass $(id) ClassD]
 ```
 
 ## Scripts as commands
