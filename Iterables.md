@@ -67,3 +67,11 @@ Enumerations define id values for different in-game objects.
 | ------ | ------------------------------------------------ |
 | roleid | Contains ids of all playable characters/classes. |
 | itemid | Contains ids of all in-game items.               |
+## Range
+Ranges are used to iterate over simple numbers.
+### Properties
+| Name | Description    |
+| ---- | -------------- |
+| i    | Numeric value. |
+### Providers
+To create a range type a starting index followed by `..` and an ending index (ex. `-3..4`). The syntax is always equivalent to `from..to` concept so a range with higher start than end will decrease its value during iteration.
