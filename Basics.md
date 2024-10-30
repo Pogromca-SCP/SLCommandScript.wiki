@@ -4,7 +4,7 @@ You can edit your scripts in any text editor. Pick whatever you're most comforta
 
 ## Language syntax overview
 > [!TIP]
-> If helper commands are enabled, you can use `slcshelper syntax` command to get syntax rules.
+> If helper commands are enabled, you can use `slcshelper syntax` command to view simplified syntax rules.
 ### Expressions
 Every script is a collection of expressions. Just like commands every expression can succeed or fail. Your script will parse and execute expressions in order until an expression fails (parsing errors also count as expression failure) or there's no more expressions left. There are only two types of expressions: commands and directives.
 
