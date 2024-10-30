@@ -3,6 +3,8 @@
 You can edit your scripts in any text editor. Pick whatever you're most comfortable with. Script changes can be tested immediately after saving, no reloading is necessary.
 
 ## Language syntax overview
+> [!TIP]
+> If helper commands are enabled, you can use `slcshelper syntax` command to get syntax rules.
 ### Expressions
 Every script is a collection of expressions. Just like commands every expression can succeed or fail. Your script will parse and execute expressions in order until an expression fails (parsing errors also count as expression failure) or there's no more expressions left. There are only two types of expressions: commands and directives.
 
@@ -185,3 +187,35 @@ Another funny trick with arguments is possible due to consoles using only spaces
 - line extensions (they're not needed anyway since the entire argument is processed as a single line)
 - comments and guards
 - script arguments (variables still can be injected)
+## Errors
+All script errors produce a stacktrace for easier identification of a root cause. Stacktraces display names of executed scripts and line numbers where the issue occured in bottom-top order. 
+> [!NOTE]
+> Stacktraces might look different depending on used scripts loader implementation.
+
+In the following example we have two scripts called `call.slcs` and `return.slcs`:
+```
+# Call a return script with 2 arguments
+return $(1) $(2)
+```
+```
+# Call original script with only 1 argument
+# This call will fail
+call $(1)
+```
+Executing `call` command will result in the following result.
+```
+Missing argument $(2), sender provided only 1 arguments
+at call.slcs:2
+at return.slcs:3
+at call.slcs:2
+```
+Stacktraces can also show which inner expression is a problem, when a failure occurs inside a directive.
+```
+[[tf2 if help] if help]
+```
+Executin this script results in:
+```
+Command 'tf2' was not found
+in if branch expression
+at bad.slcs:1
+```
