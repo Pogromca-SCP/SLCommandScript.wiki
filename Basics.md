@@ -182,7 +182,14 @@ Forrandom loop is similar to foreach loop but the order of iterated elements is 
 # Forceclasses randomly selected 10% of currently connected players to Scp173 and the remaining 90% to ClassD.
 [forceclass $(id) Scp173 forrandom player 10% else forceclass $(id) ClassD]
 ```
+## Nested scopes
+You can access variable values from higher scopes in nested loops by adding a `^` prefix to variable name for every scope level.
+```
+# To access id variable from outer loop, add ^ prefix for each scope level
+[[bc 3 $(id) $(^id) $(^name) foreach itemid] forrandom player]
 
+[[[bc 3 $(id) $(^id) $(^^id) forrandom roleid] foreach itemid] forrandom player]
+```
 ## Scripts as commands
 One of core principles of SLCS is that every script is a command. Every script can be used as a command in console or in other script. Scripts can also take arguments just like normal commands. To use an argument value in your script type `$(X)` where `X` is the index number of argument you want to use. Trying to use an argument that doesn't exist or isn't provided will result in parsing error.
 ```
