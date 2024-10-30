@@ -1,5 +1,5 @@
 # Iterable objects
-This page describes all iterable objects which are available by default. Each section describes a single object type. The description includes information about variables which can be accessed during iteration and what providers can be used to obtain objects of described type.
+This page describes all iterable objects which are available by default. Each section describes a single object type. The description includes information about properties which can be accessed during iteration and what providers can be used to obtain objects of described type.
 > [!NOTE]
 > All names are case-insensitive!
 
@@ -7,7 +7,7 @@ This page describes all iterable objects which are available by default. Each se
 > If helper commands are enabled, you can use `slcshelper iter` command to check iterable objects available on your server.
 ## Player
 Represents a player connected to the server.
-### Variables
+### Properties
 | Name   | Description                                                      |
 | ------ | ---------------------------------------------------------------- |
 | name   | Displayable player nickname.                                     |
@@ -31,7 +31,7 @@ Represents a player connected to the server.
 | disarmed_player | Retrieves all currently disarmed players.            |
 ## Room
 Represents a named room in facility (ex. SCP-914 room).
-### Variables
+### Properties
 | Name   | Description                              |
 | ------ | ---------------------------------------- |
 | name   | Displayable room type name.              |
@@ -47,7 +47,7 @@ Represents a named room in facility (ex. SCP-914 room).
 | surface_room | Retrieves all named rooms on the surface.            |
 ## Plugin
 Represents a plugin installed on the server.
-### Variables
+### Properties
 | Name    | Description            |
 | ------- | ---------------------- |
 | name    | Name of the plugin.    |
@@ -58,7 +58,7 @@ Represents a plugin installed on the server.
 | plugin        | Retrieves all installed plugins.               |
 ## Enum
 Enumerations define id values for different in-game objects.
-### Variables
+### Properties
 | Name  | Description       |
 | ----- | ----------------- |
 | id    | Numeric id value. |
