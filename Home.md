@@ -11,7 +11,15 @@ This part of documentation covers plugin installation, configuration, scripts cr
 > - console commands usage (RemoteAdmin, server console, client console)
 
 ### [User setup](./Setup#user-setup)
-### [Scripting basics](./ScriptingBasics)
+### [Scripting basics](./Scripting)
 
 ## Documentation for developers
-[COMING SOON]
+Here you can find documentation and guidelines for extending SLCS capabilities with you own extensions.
+> [!NOTE]
+> Before starting you should be already familiar with:
+> - .NET project configuration
+> - NuGet packages
+> - C# programminng language
+
+
+### [Developer setup](./Setup#developer-setup)
