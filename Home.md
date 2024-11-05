@@ -14,7 +14,7 @@ This part of documentation covers plugin installation, configuration, scripts cr
 ### [Scripting basics](./Scripting#scripting-basics)
 
 ## Documentation for developers
-Here you can find documentation and guidelines for extending SLCS capabilities with you own extensions.
+Here you can find documentation and guidelines for extending SLCS capabilities with you own extensions or customizing it for your server's needs.
 > [!NOTE]
 > Before starting you should be already familiar with:
 > - .NET project configuration
