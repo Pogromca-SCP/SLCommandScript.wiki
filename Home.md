@@ -10,7 +10,7 @@ This part of documentation covers plugin installation, configuration, scripts cr
 > - SCP:SL server plugins system (folder location, plugins configuration etc.)
 > - console commands usage (RemoteAdmin, server console, client console)
 
-### [User setup](./UserSetup)
+### [User setup](./UserSetup#user-setup)
 ### [Scripting basics](./ScriptingBasics)
 
 ## Documentation for developers
