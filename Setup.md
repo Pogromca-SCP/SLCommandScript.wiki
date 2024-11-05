@@ -50,3 +50,5 @@ Scripts put in `events` folder are registered as event handlers. Those scripts a
 
 ## Plugin configuration
 [TODO: EXPLAIN CONFIGS]
+
+# Developer setup
