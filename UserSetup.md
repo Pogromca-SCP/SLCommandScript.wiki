@@ -1,4 +1,6 @@
 # User setup
+In this section you will learn how to install and configure SLCS plugin and how script creation works in default configuration.
+
 ## Plugin installation
 Plugin can be installed automatically or manually. Automatic installation is recommended since it's easier and faster than the manual approach.
 
