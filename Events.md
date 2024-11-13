@@ -12,26 +12,23 @@ Triggered when a new player joins the game.
 Triggered when a player leaves the game.
 
 ### Arguments
-| Number | Value |
-| 1 | Leaving player's id number | 
-| 2 | Leaving player's displayed nickname |
+1. Leaving player's id number
+2. Leaving player's displayed nickname
 
 ## PlayerBanned
 Triggered when a player is banned from the game.
 
 ### Arguments
-| Number | Value |
-| 1 | Banned player's displayed nickname | 
-| 2 | Provided ban reason |
+1. Banned player's displayed nickname
+2. Provided ban reason
 
 ## PlayerKicked
 Triggered when a player is kicked from the game.
 
 ### Arguments
-| Number | Value |
-| 1 | Kicked player's id number | 
-| 2 | Kicked player's displayed nickname |
-| 3 | Provided kick reason |
+1. Kicked player's id number
+2. Kicked player's displayed nickname
+3. Provided kick reason
 
 ## PlayerCheaterReport
 Triggered when a player reports a cheater.
