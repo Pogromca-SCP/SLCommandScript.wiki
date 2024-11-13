@@ -34,23 +34,21 @@ Triggered when a player is kicked from the game.
 Triggered when a player reports a cheater.
 
 ### Arguments
-| Number | Value |
-| 1 | Reporter's id number | 
-| 2 | Reporter's displayed nickname |
-| 3 | Cheater's id number | 
-| 4 | Cheater's displayed nickname |
-| 5 | Provided reason |
+1. Reporter's id number
+2. Reporter's displayed nickname
+3. Cheater's id number
+4. Cheater's displayed nickname
+5. Provided reason
 
 ## PlayerChangeRole
 Triggered when a player role (playable class) is changed.
 
 ### Arguments
-| Number | Value |
-| 1 | Player's id number | 
-| 2 | Player's displayed nickname |
-| 3 | Old role |
-| 4 | New role |
-| 5 | Change reason |
+1. Player's id number
+2. Player's displayed nickname
+3. Old role
+4. New role
+5. Change reason
 
 
 [MORE EVENTS COMING SOON...]
