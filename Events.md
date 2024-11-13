@@ -5,9 +5,8 @@ Here's a complete list of all in-game events that can be handled with scripts.
 Triggered when a new player joins the game.
 
 ### Arguments
-| Number | Value |
-| 1 | New player's id number | 
-| 2 | New player's displayed nickname |
+1. New player's id number 
+2. New player's displayed nickname
 
 ## PlayerLeft
 Triggered when a player leaves the game.
