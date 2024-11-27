@@ -135,60 +135,60 @@ Conditional directive works similarly to `if/else` constructions in other langua
 # help command never fails so it can be used as a condition that always succeeds
 
 # Condition is always on the right side of if keyword
-[bc 3 Condition succeeded! if help ]
+[bc 3 Condition succeeded! IF help ]
 
 # But also always on the left side of else keyword
-[help else bc 3 Condition failed!]
+[help ELSE bc 3 Condition failed!]
 
 # Handling both scenarios in single expression is also possible
-[bc 3 Condition succeeded! if help else bc 3 Condition failed!]
+[bc 3 Condition succeeded! IF help ELSE bc 3 Condition failed!]
 ```
 
 ### Delays
 To create a delay directive, add `delayby` keyword after your expression and type a number which will represent expression delay in milliseconds. Optionally you can also add a name for your expression to easily identify errors in log files. The directive starts an asynchronous operation which will wait for specified duration of time and then execute its inner expression. The directive succeeds immediately, so any errors which occured during wait time or inner expression execution are saved to server logs instead of standard output. If delay directive is named, its name will be added to prefix in error logs. If the specified time is below 1, the directive is executed as a standard directive without keywords instead.
 ```
 # Works the same way as [bc 3 test]
-[bc 3 test delayby 0]
+[bc 3 test DELAYBY 0]
 
 # Executes after 5 seconds
-[bc 3 Executed after 5 seconds delayby 5000]
+[bc 3 Executed after 5 seconds DELAYBY 5000]
 
 # Named version
-[bc 3 Executed after 5 seconds delayby 5000 DelayExample]
+[bc 3 Executed after 5 seconds DELAYBY 5000 DelayExample]
 ```
 ### Foreach loops
 Foreach loop can be used to iterate on entire iterable object. Follow your expression with `foreach` keyword and [iterable object provider name](./Iterables). Inner expression can use variables to access iterated object's properties.
 ```
-[forceclass $(id) Scp173 foreach player]
+[forceclass $(id) Scp173 FOREACH player]
 ```
 ### Forrandom loops
 Forrandom loop is similar to foreach loop but the order of iterated elements is randomized. By default only a single element is used but that behavior can be adjusted with limit number or percentage (loop will still end when the last element is reached). Additional expression can be added with `else` keyword to define alternative behavior for other elements.
 ```
 # Forceclasses a random player
-[forceclass $(id) Scp173 forrandom player]
+[forceclass $(id) Scp173 FORRANDOM player]
 
 # Forceclasses 10 random players to Scp173 (will affect all players if there are only <=10 players on the server)
-[forceclass $(id) Scp173 forrandom player 10]
+[forceclass $(id) Scp173 FORRANDOM player 10]
 
 # Forceclasses randomly selected 10% of currently connected players
-[forceclass $(id) Scp173 forrandom player 10%]
+[forceclass $(id) Scp173 FORRANDOM player 10%]
 
 # Forceclasses a random player to Scp173 and all other players to ClassD.
-[forceclass $(id) Scp173 forrandom player else forceclass $(id) ClassD]
+[forceclass $(id) Scp173 FORRANDOM player ELSE forceclass $(id) ClassD]
 
 # Forceclasses 10 random players to Scp173 and all other players to ClassD (no class d will be made if there are only 10 players or less).
-[forceclass $(id) Scp173 forrandom player 10 else forceclass $(id) ClassD]
+[forceclass $(id) Scp173 FORRANDOM player 10 ELSE forceclass $(id) ClassD]
 
 # Forceclasses randomly selected 10% of currently connected players to Scp173 and the remaining 90% to ClassD.
-[forceclass $(id) Scp173 forrandom player 10% else forceclass $(id) ClassD]
+[forceclass $(id) Scp173 FORRANDOM player 10% ELSE forceclass $(id) ClassD]
 ```
 ## Nested scopes
 You can access variable values from higher scopes in nested loops by adding a `^` prefix to variable name for every scope level.
 ```
 # To access id variable from outer loop, add ^ prefix for each scope level
-[[bc 3 $(id) $(^id) $(^name) foreach itemid] forrandom player]
+[[bc 3 $(id) $(^id) $(^name) FOREACH itemid] FORRANDOM player]
 
-[[[bc 3 $(id) $(^id) $(^^id) forrandom roleid] foreach itemid] forrandom player]
+[[[bc 3 $(id) $(^id) $(^^id) FORRANDOM roleid] FOREACH itemid] FORRANDOM player]
 ```
 ## Scripts as commands
 One of core principles of SLCS is that every script is a command. Every script can be used as a command in console or in other script. Scripts can also take arguments just like normal commands. To use an argument value in your script type `$(X)` where `X` is the index number of argument you want to use. Trying to use an argument that doesn't exist or isn't provided will result in parsing error.
