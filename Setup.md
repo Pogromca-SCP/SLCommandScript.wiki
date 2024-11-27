@@ -14,7 +14,7 @@ Plugin can be installed automatically or manually. Automatic installation is rec
 3. Unzip the contents of the downloaded `*.zip` file into your server's plugin dependencies folder.
 4. Restart your server if it's already running.
 
-## File structure
+## Files structure
 Once you start your server with plugin installed you should see `SLCommandScript` folder created in your server's plugins directory. Inside you should see the following items:
 - `scripts` folder
 - `pluginConfig.yml`
@@ -71,7 +71,7 @@ The behavior of SLCS can be altered with configuration. This section explains ho
 Scripts loader is responsible for managing scripts at runtime and the used scripting language pipeline. This setting allows you to choose which scripts loader should be loaded with the plugin. The default provided implementation works on server's local file system exactly as described in this documentation and applies standard unmodified SLCS language pipeline. Using a custom scripts loader implementation can change the way how scripts are managed on the server and how SLCS interpreter behaves. If you want to you can use a custom scripts loader to replace SLCS with a completely different scripting language.
 
 #### enable_helper_commands
-If this option is enabled, the plugin will register a helper command `slcshelper` to all supported consoles. Helper command can provide simplified overwiev of language syntax or a list of available iterables and a mechanism to check what variables they provide.
+If this option is enabled, the plugin will register a helper command `slcshelper` to all consoles defined in `allowed_script_command_types` config property. Helper command can provide simplified overview of language syntax or a list of available iterables and a mechanism to check what variables they provide.
 
 ### Scripts Loader Config
 `scriptsLoaderConfig.yml` contains configuration for scripts loader. The effects may vary between different implementations. Here's a description of effects for default implementation. 
