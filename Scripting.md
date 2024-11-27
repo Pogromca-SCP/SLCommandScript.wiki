@@ -232,7 +232,7 @@ at call.slcs:2
 ```
 Stacktraces can also show which inner expression is a problem, when a failure occurs inside a directive.
 ```
-[[tf2 if help] if help]
+[[tf2 IF help] IF help]
 ```
 Executin this script results in:
 ```
