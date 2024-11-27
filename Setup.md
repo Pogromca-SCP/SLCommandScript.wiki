@@ -54,7 +54,7 @@ You can also create additional subdirectories inside your scripts folders and pu
 > Parent command always fails, so try to always provide a valid subcommand.
 
 ## Creating event handlers
-Scripts put in `events` folder are registered as event handlers. Those scripts are executed automatically by server when an appropriate in-game event occurs. They cannot be accessed from any console or script. The name of your script must match the name of the event you want to handle. Optional `On` prefix is also allowed if preferable (ex. both `PlayerJoined` and `OnPlayerJoined` are valid event handler names). [TODO: LIST OF EVENTS]
+Scripts put in `events` folder are registered as event handlers. Those scripts are executed automatically by server when an appropriate in-game event occurs. They cannot be accessed from any console or script. The name of your script must match the name of the event you want to handle. Optional `On` prefix is also allowed if preferable (ex. both `PlayerJoined` and `OnPlayerJoined` are valid event handler names). [See full list of events here](./Events)
 > [!NOTE]
 > Event names are case insensitive. `PlayerJoined` gives the same results as `playerJoined`.
 
