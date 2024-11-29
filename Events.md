@@ -123,3 +123,84 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 1. Player's id number 
 2. Player's displayed nickname
 3. Is successful boolean
+
+## PlayerActivateGenerator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerUsingIntercom
+1. Player's id number
+2. Player's displayed nickname
+3. Intercom state
+
+## PlayerCloseGenerator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerDamagedShootingTarget
+1. Player's id number
+2. Player's displayed nickname
+3. Damage amount
+
+## PlayerDamagedWindow
+1. Player's id number
+2. Player's displayed nickname
+3. Damage amount
+
+## PlayerDeactivatedGenerator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerOpenGenerator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerInteractShootingTarget
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerInteractLocker
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerInteractElevator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerUnlockGenerator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerInteractDoor
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerInteractGenerator
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerAimWeapon
+1. Is aiming boolean
+2. Item type name
+3. Player's id number
+4. Player's displayed nickname
+
+## PlayerDryfireWeapon
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+## PlayerReloadWeapon
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+## PlayerShotWeapon
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+## PlayerUnloadWeapon
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
