@@ -204,3 +204,116 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 1. Item type name
 2. Player's id number
 3. Player's displayed nickname
+
+## PlayerCancelUsingItem
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+## PlayerChangeItem
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerDropAmmo
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Amount of dropped ammo
+
+## PlayerDropItem
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerDroppedAmmo
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Amount of dropped ammo
+
+## PlayerDropedpItem
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerPickupAmmo
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerPickupArmor
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerPickupScp330
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerSearchPickup
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerSearchedPickup
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerThrowItem
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerToggleFlashlight
+1. Player's id number
+2. Player's displayed nickname
+3. Is toggled boolean
+
+## PlayerUsedItem
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerUseHotkey
+1. Player's id number
+2. Player's displayed nickname
+3. Action name
+
+## PlayerUseItem
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerInteractScp330
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerThrowProjectile
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+## PlayerPreCoinFlip
+1. Player's id number
+2. Player's displayed nickname
+
+## PlayerCoinFlip
+1. Player's id number
+2. Player's displayed nickname
+3. Is tails boolean
+
+## PlayerChangeRadioRange
+1. Player's id number
+2. Player's displayed nickname
+3. Selected radio range level
+
+## PlayerRadioToggle
+1. New state boolean
+2. Player's id number
+3. Player's displayed nickname
+
+## PlayerUsingRadio
+1. Player's id number
+2. Player's displayed nickname
