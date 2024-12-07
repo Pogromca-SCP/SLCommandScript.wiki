@@ -317,3 +317,21 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 ## PlayerUsingRadio
 1. Player's id number
 2. Player's displayed nickname
+
+## LczDecontaminationStart
+## LczDecontaminationAnnouncement
+1. Announcement id number
+
+## MapGenerated
+## GrenadeExploded
+1. Item type name
+
+## ItemSpawned
+1. Item type name
+
+## GeneratorActivated
+## PlaceBlood
+1. Player's id number
+2. Player's displayed nickname
+
+## PlaceBulletHole
