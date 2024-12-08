@@ -338,3 +338,57 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 2. Player's displayed nickname
 
 ## PlaceBulletHole
+
+## RoundEnd
+1. Leading team name
+
+## RoundRestart
+
+## RoundStart
+
+## WaitingForPlayers
+
+## TeamRespawnSelected
+1. Spawned team name
+
+## TeamRespawn
+1. Spawned team name
+2. Next wave max size
+
+## RoundEndConditionsCheck
+
+## WarheadStart
+1. Player's id number
+2. Player's displayed nickname
+
+## WarheadStop
+1. Player's id number
+2. Player's displayed nickname
+
+## WarheadDetonation
+
+## PlayerGameConsoleCommand
+1. Player's id number
+2. Player's displayed nickname
+3. Executed command
+
+## RemoteAdminCommand
+1. Executed commmand
+
+## ConsoleCommand
+1. Executed command
+
+## RemoteAdminCommandExecuted
+1. Executed command
+
+## PlayerGameConsoleCommandExecuted
+1. Player's id number
+2. Player's displayed nickname
+3. Executed command
+
+## ConsoleCommandExecuted
+1. Executed command
+
+## CassieAnnouncesScpTermination
+1. Player role name
+2. CASSIE announcement
