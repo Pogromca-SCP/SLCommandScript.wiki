@@ -392,3 +392,182 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 ## CassieAnnouncesScpTermination
 1. Player role name
 2. CASSIE announcement
+
+## Scp914Activate
+1. Player's id number
+2. Player's displayed nickname
+3. Selected knob setting
+
+## Scp914KnobChange
+1. Player's id number
+2. Player's displayed nickname
+3. Selected knob setting
+
+## Scp914UpgradeInventory
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Selected knob setting
+
+## Scp914UpgradePickup
+1. Item type name
+2. Selected knob setting
+
+## Scp914PickupUpgraded
+1. Item type name
+2. Selected knob setting
+
+## Scp914InventoryItemUpgraded
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Selected knob setting
+
+## Scp914ProcessPlayer
+1. Player's id number
+2. Player's displayed nickname
+3. Selected knob setting
+
+## Scp106Stalking
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp106TeleportPlayer
+1. Attacker's id number
+2. Attacker's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+## Scp173PlaySound
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp173BreakneckSpeeds
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp173NewObserver
+1. Attacker's id number
+2. Attacker's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+## Scp173SnapPlayer
+1. Attacker's id number
+2. Attacker's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+## Scp173CreateTantrum
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp939CreateAmnesticCloud
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp939Lunge
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp939Attack
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp079GainExperience
+1. Player's id number
+2. Player's displayed nickname
+3. Exp amount
+4. Exp reason
+
+## Scp079LevelUpTier
+1. Player's id number
+2. Player's displayed nickname
+3. New tier
+
+## Scp079UseTesla
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp079LockdownRoom
+1. Player's id number
+2. Player's displayed nickname
+3. Room name
+
+## Scp079CancelRoomLockdown
+1. Player's id number
+2. Player's displayed nickname
+3. Room name
+
+## Scp079LockDoor
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp079UnlockDoor
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp079BlackoutZone
+1. Player's id number
+2. Player's displayed nickname
+3. Zone name
+
+## Scp079BlackoutRoom
+1. Player's id number
+2. Player's displayed nickname
+3. Zone name
+
+## Scp049ResurrectBody
+1. Player's id number
+2. Player's displayed nickname
+3. Resurrected player's id number
+4. Resurrected player's displayed nickname
+
+## Scp049StartResurrectingBody
+1. Player's id number
+2. Player's displayed nickname
+3. Resurrected player's id number
+4. Resurrected player's displayed nickname
+
+## Scp096AddingTarget
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+## Scp096Enraging
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp096ChangeState
+1. Player's id number
+2. Player's displayed nickname
+3. New rage state
+
+## Scp096Charging
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp096PryingGate
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp096TryNotCry
+1. Player's id number
+2. Player's displayed nickname
+
+## Scp096StartCrying
+1. Player's id number
+2. Player's displayed nickname
+
+## BanIssued
+1. Ban id
+2. Ban type
+
+## BanRevoked
+1. Ban id
+2. Ban type
+
+## BanUpdated
+1. Ban id
+2. Ban type
