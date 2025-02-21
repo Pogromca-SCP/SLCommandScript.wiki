@@ -68,6 +68,7 @@ You can also add metadata to your scripts. The plugin expects the metadata to be
 
 > [!WARNING]
 > If the file is not in proper JSON format the metadata will not be updated!
+>
 > Metadata attributes are case sensitive, attribute `Description` is not the same as `description`!!!
 
 ### Description
@@ -77,10 +78,10 @@ An explanatory text describing what is the purpose of a script or how it should 
 An array of strings showing what kind of arguments a script is expecting. Has no effects on interpter.
 
 ### Arity
-A minimum amount of arguments required to run this script. Interpreter is not started if script invoker does not provide enough arguments.
+A minimum amount of arguments required to run a script. Interpreter is not started if script invoker does not provide enough arguments.
 
 ### RequiredPerms
-An array of permissions that are required to run a script. Interpreter is not started if script invoker does not have all listed permissions. Uses standard permissions system but it can be hooked to other systems by setting custom permissions resolver implementation in configuration.
+An array of permissions that are required to run a script. Interpreter is not started if script invoker does not have all listed permissions. Uses standard permissions system but it can be hooked to other systems by setting custom permissions resolver implementation in plugin configuration.
 ```json
 {
     "Description": "Bans a specific player from server for 24 hours.",
@@ -118,11 +119,11 @@ Defines allowed script command types (Console, GameConsole or RemoteAdmin), set 
 Defines a maximum amount of concurrent executions a single script can have, use it to set max recursion depth.
 
 # Developer setup
-To start utilizing or extending SLCS within your own project simply add a NuGet package reference to [SLCommandScript.Core](https://www.nuget.org/packages/SLCommandScript.Core) library. It exposes all interfaces, objects and utilities that you will need.
+To start utilizing or extending SLCS within your own project simply add a NuGet package reference to [SLCommandScript.Core](https://www.nuget.org/packages/SLCommandScript.Core) library. It exposes all interfaces, objects and utilities that you will need. [Click here to learn more](https://github.com/Pogromca-SCP/SLCommandScript/wiki/DevGuide)
 ```xml
-    <PackageReference Include="SLCommandScript.Core" Version="1.0.2" />
+<PackageReference Include="SLCommandScript.Core" Version="1.0.2" />
 ```
-The library heavily relies on types built into the game and sometimes adding a reference to SCP:SL assemblies might be necessary. This can be achieved by providing a full or relational path to game files. A more comfortable approach is to create a dedicated environment variable pointing to directory where the dedicated server is installed.
+The library heavily relies on types built into the game and sometimes adding a reference to SCP:SL assemblies might be necessary. This can be achieved by providing a full or relational path to server `*.dll` files. Consider creating a dedicated environment variable pointing to directory where the dedicated server is installed.
 ```xml
-    <Reference Include="NorthwoodLib" HintPath="$(SL_REFERENCES)/NorthwoodLib.dll" />
+<Reference Include="NorthwoodLib" HintPath="$(SL_REFERENCES)/NorthwoodLib.dll" />
 ```
