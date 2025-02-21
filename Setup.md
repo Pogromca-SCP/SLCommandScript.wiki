@@ -61,6 +61,35 @@ Scripts put in `events` folder are registered as event handlers. Those scripts a
 > [!IMPORTANT]
 > Each event can be handled by only one script! New handler created for the same event will override the existing one.
 
+## Adding script metadata
+You can also add and adjust metadata for your scripts. The plugin expects the metadata to be located in separate JSON file in the same directory and with the same name as the associated script (ex. `my_script.json` contains metadata for `my_script.slcs`).
+> [!IMPORTANT]
+> Metadata files work only with regular scripts. Event handlers are not supported.
+
+> [!WARNING]
+> If the file is not in proper JSON format the metadata will not be updated!
+> Metadata attributes are case sensitive, attribute `Description` is not the same as `description`!!!
+
+### Description
+An explanatory text describing what is the purpose of a script or how it should be used. Has no effects on interpter.
+
+### Usage
+An array of strings showing what kind of arguments a script is expecting. Has no effects on interpter.
+
+### Arity
+A minimum amount of arguments required to run this script. Interpreter is not started if script invoker does not provide enough arguments.
+
+### RequiredPerms
+An array of permissions that are required to run a script. Interpreter is not started if script invoker does not have all listed permissions. Uses standard permissions system but it can be hooked to other systems by setting custom permissions resolver implementation in configuration.
+```json
+{
+    "Description": "Bans a specific player from server for 24 hours.",
+    "Usage": ["Player", "Reason (Optional)"],
+    "Arity": 1,
+    "RequiredPerms": ["KickingAndShortTermBanning", "BanningUpToDay"]
+}
+```
+
 ## Plugin configuration
 The behavior of SLCS can be altered with configuration. This section explains how each setting can affect the behavior of plugin or scripts.
 
@@ -89,3 +118,11 @@ Defines allowed script command types (Console, GameConsole or RemoteAdmin), set 
 Defines a maximum amount of concurrent executions a single script can have, use it to set max recursion depth.
 
 # Developer setup
+To start utilizing or extending SLCS within your own project simply add a NuGet package reference to [SLCommandScript.Core](https://www.nuget.org/packages/SLCommandScript.Core) library. It exposes all interfaces, objects and utilities that you will need.
+```xml
+    <PackageReference Include="SLCommandScript.Core" Version="1.0.2" />
+```
+The library heavily relies on types built into the game and sometimes adding a reference to SCP:SL assemblies might be necessary. This can be achieved by providing a full or relational path to game files. A more comfortable approach is to create a dedicated environment variable pointing to directory where the dedicated server is installed.
+```xml
+    <Reference Include="NorthwoodLib" HintPath="$(SL_REFERENCES)/NorthwoodLib.dll" />
+```
