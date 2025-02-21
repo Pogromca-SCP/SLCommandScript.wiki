@@ -23,3 +23,4 @@ Here you can find documentation and guidelines for extending SLCS capabilities w
 
 
 ### [Developer setup](./Setup#developer-setup)
+### [Developer guide](./DevGuide)
