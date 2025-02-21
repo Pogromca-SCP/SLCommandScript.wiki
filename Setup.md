@@ -119,7 +119,7 @@ Defines allowed script command types (Console, GameConsole or RemoteAdmin), set 
 Defines a maximum amount of concurrent executions a single script can have, use it to set max recursion depth.
 
 # Developer setup
-To start utilizing or extending SLCS within your own project simply add a NuGet package reference to [SLCommandScript.Core](https://www.nuget.org/packages/SLCommandScript.Core) library. It exposes all interfaces, objects and utilities that you will need. [Click here to learn more](https://github.com/Pogromca-SCP/SLCommandScript/wiki/DevGuide)
+To start utilizing or extending SLCS within your own project simply add a NuGet package reference to [SLCommandScript.Core](https://www.nuget.org/packages/SLCommandScript.Core) library. It exposes all interfaces, objects and utilities that you will need. [Check developer guide to learn more](https://github.com/Pogromca-SCP/SLCommandScript/wiki/DevGuide)
 ```xml
 <PackageReference Include="SLCommandScript.Core" Version="1.0.2" />
 ```
