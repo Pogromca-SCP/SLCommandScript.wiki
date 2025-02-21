@@ -62,7 +62,7 @@ Scripts put in `events` folder are registered as event handlers. Those scripts a
 > Each event can be handled by only one script! New handler created for the same event will override the existing one.
 
 ## Adding script metadata
-You can also add metadata for your scripts. The plugin expects the metadata to be located in separate JSON file in the same directory and with the same name as the associated script (ex. `my_script.json` contains metadata for `my_script.slcs`).
+You can also add metadata to your scripts. The plugin expects the metadata to be located in separate JSON file in the same directory and with the same name as the associated script (ex. `my_script.json` contains metadata for `my_script.slcs`).
 > [!IMPORTANT]
 > Metadata files work only with regular scripts. Event handlers are not supported.
 
