@@ -93,6 +93,8 @@ An array of permissions that are required to run a script. Interpreter is not st
 
 ## Plugin configuration
 The behavior of SLCS can be altered with configuration. This section explains how each setting can affect the behavior of plugin or scripts.
+> [!IMPORTANT]
+> Configuration values are only read when the plugin is initializing. Changing values won't take effect until the plugin is restarted. You can install [PluginCommands](https://github.com/Pogromca-SCP/PluginCommands) to toggle plugins off/on without restarting the server.
 
 ### Plugin Config
 `pluginConfig.yml` contains general plugin configuration.
@@ -126,4 +128,8 @@ To start utilizing or extending SLCS within your own project simply add a NuGet 
 The library heavily relies on types built into the game and sometimes adding a reference to SCP:SL assemblies might be necessary. This can be achieved by providing a full or relational path to server `*.dll` files. Consider creating a dedicated environment variable pointing to directory where the dedicated server is installed.
 ```xml
 <Reference Include="NorthwoodLib" HintPath="$(SL_REFERENCES)/NorthwoodLib.dll" />
+```
+Your project should target `.NET Framework v4.8`. Projects targeting newer platforms can also work but they are very likely to have unexpected behavior, especially when referencing types from game assemblies.
+```xml
+<TargetFramework>net48</TargetFramework>
 ```
