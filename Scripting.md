@@ -79,7 +79,7 @@ Guards are specialized comments which control interpreter behavior for current s
 > [!NOTE]
 > Guard setting values are case insensitive. `NOClip` gives the same results as `noClip`.
 ### Permission guards
-Permission guards are started with `!`. They control what permissions command sender must have to execute the following expressions. By default the script does not perform permissions validation since most of in-game levels have proper verification but plugin commands may provide varying levels of security. Permission guards allow you to properly secure certain parts of your script and prevent privilege escalation attacks.
+Permission guards are started with `!`. They control what permissions command sender must have to execute the following expressions. By default the script does not perform permissions validation since most of in-game commands have proper verification but plugin commands may provide varying levels of security. Permission guards allow you to properly secure certain parts of your script and prevent privilege escalation attacks.
 > [!NOTE]
 > Depending on plugin configuration permission guards can use different permission systems for verification.
 ```
