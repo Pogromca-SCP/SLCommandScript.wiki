@@ -53,7 +53,7 @@ public void Dispose()
 Should cleanup resources and disable all language pipeline and scripts features.
 
 ## Custom iterable object
-Iterable objects are used by `FOREACH` and `FORRANDOM` loop directives. They provide the elements to iterate over and optionally they can also provide addtional data that inner loop expression can use via variables. The plugin provides a variety of iterable objects by default but it also has support for custom iterable objects.
+Iterable objects are used by `foreach` and `forrandom` loop directives. They provide the elements to iterate over and optionally they can also provide addtional data that loop's inner expression can use via variables. The plugin provides a variety of iterable objects by default but it also has support for custom iterable objects.
 
 ### Providers
 Iterable object provider is a function that takes no arguments and returns a valid iterable object instance. They are stored in a globally accessible dictionary with case insensitive keys within `SLCommandScript.Core.Iterables.IterablesUtils` class. You can add new iterable object provider or replace an existing one by setting a dictionary entry with appropriate function.
@@ -85,10 +85,10 @@ Special iterable object used to represent collections with no elements. It's rec
 A generic interface implementation that can accept any `enum` type and iterate over its values. Can be configured to ignore `None` values if needed.
 
 #### ListIterable
-Most common interface implementation that can iterate over any `System.Collections.IEnumerable<T>` object. Provide a mapper function to retrieve variables from iterated objects.
+Most common interface implementation that can iterate over any `System.Collections.IEnumerable<T>` object. Requires a mapper function to retrieve variables from iterated objects.
 
 #### SingleItemIterable
-Simulates an iterable object with a single element. Provide a mapper function to retrieve variables from iterated object.
+Simulates an iterable object with a single element. Requires a mapper function to retrieve variables from iterated object.
 
 ### IIterable members
 ```csharp
@@ -101,29 +101,39 @@ public int Count { get; }
 ```
 Returns amount of contained elements.
 
-
 ```csharp
 public bool LoadNext(IDictionary<string, string> targetVars);
 ```
-Performs next iteration step and loads new property values into provided dictionary.
+Is responsible for performing next iteration step and loading new property values into provided dictionary.
 
+#### Params
+- `targetVars` Dictionary to insert properties into.
+
+#### Return
+Should return `true` when iteration can be continued and `false` otherwise.
 
 ```csharp
 public void Randomize();
 ```
-Randomizes contained elements.
+Should randomize contained elements.
 
 ```csharp
 public void Randomize(int amount);
 ```
-Randomizes contained elements and limits their amount.
+Should randomize contained elements and limit their amount.
+
+#### Params
+- `amount` Amount of random elements to select from iterable object, negative values disable the limit, zero disables randomization.
 
 ```csharp
 public void Randomize(float amount);
 ```
-Randomizes contained elements and limits their amount.
+Should randomize contained elements and limit their amount.
+
+#### Params
+- `amount` Percentage of random elements to select from iterable object, negative values disable the limit, zero disables randomization.
 
 ```csharp
 public void Reset();
 ```
-Resets the iteration process.
+Should reset iteration process.
