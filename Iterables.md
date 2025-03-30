@@ -1,5 +1,5 @@
 # Iterable objects
-This page describes all iterable objects which are available by default. Each section describes a single object type. The description includes information about properties which can be accessed during iteration and what providers can be used to obtain objects of described type.
+This page describes all iterable object providers which are available by default. Each section describes a single object type. The description includes information about properties which can be accessed during iteration and what providers can be used to obtain objects of described type.
 > [!NOTE]
 > All names are case-insensitive!
 
