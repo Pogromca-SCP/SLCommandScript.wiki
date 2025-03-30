@@ -51,3 +51,79 @@ Use this method to initialize scripts loading and language pipeline.
 public void Dispose()
 ```
 Should cleanup resources and disable all language pipeline and scripts features.
+
+## Custom iterable object
+Iterable objects are used by `FOREACH` and `FORRANDOM` loop directives. They provide the elements to iterate over and optionally they can also provide addtional data that inner loop expression can use via variables. The plugin provides a variety of iterable objects by default but it also has support for custom iterable objects.
+
+### Providers
+Iterable object provider is a function that takes no arguments and returns a valid iterable object instance. They are stored in a globally accessible dictionary with case insensitive keys within `SLCommandScript.Core.Iterables.IterablesUtils` class. You can add new iterable object provider or replace an existing one by setting a dictionary entry with appropriate function.
+
+```csharp
+using SLCommandScript.Core.Iterables;
+
+IterablesUtils.Providers["<your_iterable_name"] = () => new EnumIterable<MyEnum>(false);
+```
+
+You can also remove an iterable object provider by removing the corresponding entry from the dictionary.
+
+```csharp
+using SLCommandScript.Core.Iterables;
+
+IterablesUtils.Providers.Remove("<your_iterable_name");
+```
+
+Your custom provider can return any object implementing `SLCommandScript.Core.Iterables.IIterable` interface. You can either create your own custom implementation or use one of available built-in implementations from `SLCommandScript.Core.Iterables` namespace.
+
+> [!WARNING]
+> Setting an iterable object provider to `null` or to a function that returns `null` will result in a script parsing error when a script tries to use it.
+
+### Built-in implementations
+#### EmptyIterable
+Special iterable object used to represent collections with no elements. It's recommended to use `EmptyIterable.Instance` to retrieve an instance instead of creating new objects.
+
+#### EnumIterable
+A generic interface implementation that can accept any `enum` type and iterate over its values. Can be configured to ignore `None` values if needed.
+
+#### ListIterable
+Most common interface implementation that can iterate over any `System.Collections.IEnumerable<T>` object. Provide a mapper function to retrieve variables from iterated objects.
+
+#### SingleItemIterable
+Simulates an iterable object with a single element. Provide a mapper function to retrieve variables from iterated object.
+
+### IIterable members
+```csharp
+public bool IsAtEnd { get; }
+```
+Tells whether or not the end of the collection/iteration was reached.
+
+```csharp
+public int Count { get; }
+```
+Returns amount of contained elements.
+
+
+```csharp
+public bool LoadNext(IDictionary<string, string> targetVars);
+```
+Performs next iteration step and loads new property values into provided dictionary.
+
+
+```csharp
+public void Randomize();
+```
+Randomizes contained elements.
+
+```csharp
+public void Randomize(int amount);
+```
+Randomizes contained elements and limits their amount.
+
+```csharp
+public void Randomize(float amount);
+```
+Randomizes contained elements and limits their amount.
+
+```csharp
+public void Reset();
+```
+Resets the iteration process.
