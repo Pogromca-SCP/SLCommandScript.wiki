@@ -21,6 +21,9 @@ Should return `true` when command sender passed permission check and `false` oth
 ## Custom scripts loader
 Scripts loader is responsible for managing scripts at runtime and the used scripting language pipeline. Plugin configuration allows you to choose which scripts loader should be loaded with the plugin. The default provided implementation works on server's local file system exactly as described in this documentation and applies standard unmodified SLCS language pipeline. Using a custom scripts loader implementation can change the way how scripts are managed on the server and how SLCS interpreter behaves. If you want to you can use a custom scripts loader to replace SLCS with a completely different scripting language. To create a custom scripts loader implement `SLCommandScript.Core.IScriptsLoader` interface.
 
+> [!TIP]
+> `SLCommandScript.Core.Commands.CommandsUtils` static class provides functions that can be handy when making new scripts loader implementation.
+
 ### IScriptsLoader members
 ```csharp
 public string LoaderName { get; }
@@ -76,6 +79,9 @@ Your custom provider can return any object implementing `SLCommandScript.Core.It
 
 > [!WARNING]
 > Setting an iterable object provider to `null` or to a function that returns `null` will result in a script parsing error when a script tries to use it.
+
+> [!TIP]
+> `SLCommandScript.Core.Iterables.IterablesUtils` static class provides functions that can be handy when making new iterable object implementation.
 
 ### Built-in implementations
 #### EmptyIterable
@@ -136,4 +142,4 @@ Should randomize contained elements and limit their amount.
 ```csharp
 public void Reset();
 ```
-Should reset iteration process.
+Should reset the iteration process.
