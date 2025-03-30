@@ -129,7 +129,7 @@ The library heavily relies on types built into the game and sometimes adding a r
 ```xml
 <Reference Include="NorthwoodLib" HintPath="$(SL_REFERENCES)/NorthwoodLib.dll" />
 ```
-Your project should target `.NET Framework v4.8`. Projects targeting newer platforms can also work but they are very likely to have unexpected behavior, especially when referencing types from game assemblies.
+Your project should target `.NET Framework v4.8`. Projects targeting newer platforms can also work in theory but they are very likely to have unexpected behavior, especially when referencing types from game assemblies.
 ```xml
 <TargetFramework>net48</TargetFramework>
 ```
