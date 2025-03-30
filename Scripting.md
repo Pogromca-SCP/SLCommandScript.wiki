@@ -94,7 +94,7 @@ bc 2 Visible to Noclip & Commands users
 bc 2 Visible to anyone
 ```
 ### Scope guards
-Scope guards are started with `?`. They control what elements of console hierarchy should be included in command searches. By default the script uses full console hierarchy when looking up commands to use. When a command expression is encountered the interpreter checks if a command with matching name or alias exists on next console available in scope. If nothing is found the console is ignored. This step is repeated until the end of consoles hierarchy is reached (parsing error) or until an existing command is found (command is executed). Full console hierarchy is visualized below.
+Scope guards are started with `?`. They control what elements of console hierarchy should be included in command searches. By default the script uses full console hierarchy when looking up commands to use. When a command expression is encountered the interpreter checks if a command with matching name or alias exists on next console available in scope. If nothing is found the console is ignored. This step is repeated until the end of consoles hierarchy is reached (parsing error) or until an existing command is found (command is executed). Full console hierarchy is made out of 3 consoles. RemoteAdmin always takes the priority, LocalAdmin is checked right after (if it exists) and the client console is used as a last resort.
 ```mermaid
 graph TD
 RemoteAdmin --> Console
@@ -223,7 +223,7 @@ return $(1) $(2)
 # This call will fail
 call $(1)
 ```
-Executing `call` command will result in the following result.
+Executing `call` command will result in the following stacktrace.
 ```
 Missing argument $(2), sender provided only 1 arguments
 at call.slcs:2
