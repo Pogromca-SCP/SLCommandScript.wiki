@@ -123,7 +123,7 @@ Defines a maximum amount of concurrent executions a single script can have, use 
 # Developer setup
 To start utilizing or extending SLCS within your own project simply add a NuGet package reference to [SLCommandScript.Core](https://www.nuget.org/packages/SLCommandScript.Core) library. It exposes all interfaces, objects and utilities that you will need. [Check developer guide to learn more](./DevGuide)
 ```xml
-<PackageReference Include="SLCommandScript.Core" Version="1.0.2" />
+<PackageReference Include="SLCommandScript.Core" />
 ```
 The library heavily relies on types built into the game and sometimes adding a reference to SCP:SL assemblies might be necessary. This can be achieved by providing a full or relational path to server `*.dll` files. Consider creating a dedicated environment variable pointing to directory where the dedicated server is installed.
 ```xml
