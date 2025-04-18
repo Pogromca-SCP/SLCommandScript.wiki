@@ -53,7 +53,7 @@ Use this method to initialize scripts loading and language pipeline.
 ```csharp
 public void Dispose()
 ```
-Should cleanup resources and disable all language pipeline and scripts features.
+Should cleanup resources and disable all language pipeline and scripts features. Consider utilizing proper [Dispose Pattern](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/dispose-pattern) when implementing this method.
 
 ## Custom iterable object
 Iterable objects are used by `foreach` and `forrandom` loop directives. They provide the elements to iterate over and optionally they can also provide addtional data that loop's inner expression can use via variables. The plugin provides a variety of iterable objects by default but it also has support for custom iterable objects.
