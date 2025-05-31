@@ -10,8 +10,8 @@ This part of documentation covers plugin installation, configuration, scripts cr
 > - SCP:SL server plugins system (folder location, plugins configuration etc.)
 > - console commands usage (RemoteAdmin, server console, client console)
 
-### [User setup](./Setup#user-setup)
-### [Scripting basics](./Scripting#scripting-basics)
+- [User setup](./Setup#user-setup)
+- [Scripting basics](./Scripting#scripting-basics)
 
 ## Documentation for developers
 Here you can find documentation and guidelines for extending SLCS capabilities with you own extensions or customizing it for your server's needs.
@@ -21,6 +21,5 @@ Here you can find documentation and guidelines for extending SLCS capabilities w
 > - NuGet packages
 > - C# programming language
 
-
-### [Developer setup](./Setup#developer-setup)
-### [Developer guide](./DevGuide)
+- [Developer setup](./Setup#developer-setup)
+- [Developer guide](./DevGuide)
