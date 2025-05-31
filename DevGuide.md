@@ -183,3 +183,15 @@ Should randomize contained elements and limit their amount.
 public void Reset();
 ```
 Should reset the iteration process.
+
+## 🛤️ Default language pipeline
+Every script is processed by few components. The steps described below are repeated for every script expression until the end of the script is reached or an error occurs.
+```mermaid
+flowchart LR
+loader[Scripts Loader]-- Script + Arguments -->Lexer
+Lexer-- Tokens -->Parser
+Parser-- Exression -->Interpreter
+```
+1. An instance of `SLCommandScript.Core.Language.Lexer` is processing received script text into a list of tokens. An inner lexer instance is used for injection of script arguments values into produced tokens. Certain guards which can prevent expression execution are also evaluated during this stage.
+2. `SLCommandScript.Core.Language.Parser` parses received tokens list into a valid expression. This component is responsible for majority of script validation and most of the parsing errors are originating from this step.
+3. `SLCommandScript.Core.Language.Interpreter` takes the parsed expression and executes it accordingly.
