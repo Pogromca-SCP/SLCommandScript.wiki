@@ -5,73 +5,99 @@ This page describes all iterable object providers which are available by default
 
 > [!TIP]
 > If helper commands are enabled, you can use `slcshelper iter` command to check iterable objects available on your server.
-## Player
+
+## 🗣️ Player
 Represents a player connected to the server.
-### Properties
-| Name   | Description                                                      |
-| ------ | ---------------------------------------------------------------- |
-| name   | Displayable player nickname.                                     |
-| id     | Player id number.                                                |
-| team   | Name of the team the player is currently assigned to.            |
-| role   | Name of the character/class player is currently playing as.      |
-| roleid | Id number of the character/class player is currently playing as. |
-### Providers
-| Name            | Description                                          |
-| --------------- | ---------------------------------------------------- |
-| player          | Retrieves all players currently connected to server. |
-| classd          | Retrieves all class-d players.                       |
-| scientist       | Retrieves all scientist players.                     |
-| mtf             | Retrieves all MTF players.                           |
-| chaos           | Retrieves all CI players.                            |
-| scp             | Retrieves all SCP players.                           |
-| human           | Retrieves all human players.                         |
-| tutorial        |Retrieves all tutorial players.                       |
-| spectator       | Retrieves all spectator players.                     |
-| alive_player    | Retrieves all currently alive players.               |
-| disarmed_player | Retrieves all currently disarmed players.            |
-## Room
+
+**Properties**
+| Name   | Description                                                      | Added in |
+| ------ | ---------------------------------------------------------------- | -------- |
+| name   | Displayable player nickname.                                     | 1.0.0    |
+| id     | Player id number.                                                | 1.0.0    |
+| team   | Name of the team the player is currently assigned to.            | 1.0.0    |
+| role   | Name of the character/class player is currently playing as.      | 1.0.0    |
+| roleid | Id number of the character/class player is currently playing as. | 1.0.0    |
+
+**Providers**
+| Name            | Description                                          | Added in |
+| --------------- | ---------------------------------------------------- | -------- |
+| player          | Retrieves all players currently connected to server. | 1.0.0    |
+| classd          | Retrieves all class-d players.                       | 1.0.0    |
+| scientist       | Retrieves all scientist players.                     | 1.0.0    |
+| mtf             | Retrieves all MTF players.                           | 1.0.0    |
+| chaos           | Retrieves all CI players.                            | 1.0.0    |
+| scp             | Retrieves all SCP players.                           | 1.0.0    |
+| human           | Retrieves all human players.                         | 1.0.0    |
+| tutorial        | Retrieves all tutorial players.                      | 1.0.0    |
+| spectator       | Retrieves all spectator players.                     | 1.0.0    |
+| alive_player    | Retrieves all currently alive players.               | 1.0.0    |
+| disarmed_player | Retrieves all currently disarmed players.            | 1.0.0    |
+| npc             | Retrieves all NPCs.                                  | 2.0.0    |
+| dummy           | Retrieves all dummies.                               | 2.0.0    |
+
+## 🧱 Room
 Represents a named room in facility (ex. SCP-914 room).
-### Properties
-| Name   | Description                              |
-| ------ | ---------------------------------------- |
-| name   | Displayable room type name.              |
-| id     | Room type id number.                     |
-| zone   | Name of the zone the room is located in. |
-### Providers
-| Name         | Description                                          |
-| ------------ | ---------------------------------------------------- |
-| room         | Retrieves all named rooms in facility.               |
-| lcz_room     | Retrieves all named rooms in Light Containment Zone. |
-| hcz_room     | Retrieves all named rooms in Heavy Containment Zone. |
-| ez_room      | Retrieves all named rooms in Entrance Zone.          |
-| surface_room | Retrieves all named rooms on the surface.            |
-## Plugin
+
+**Properties**
+| Name   | Description                              | Added in |
+| ------ | ---------------------------------------- | -------- |
+| name   | Displayable room type name.              | 1.0.0    |
+| id     | Room type id number.                     | 1.0.0    |
+| zone   | Name of the zone the room is located in. | 1.0.0    |
+| shape  | Name of the room shape.                  | 2.0.0    |
+
+**Legacy Properties**
+| Name   | Description                              | Available in |
+| ------ | ---------------------------------------- | ------------ |
+| id     | Room type id number.                     | 1.0.0-1.0.2  |
+
+**Providers**
+| Name         | Description                                          | Added in |
+| ------------ | ---------------------------------------------------- | -------- |
+| room         | Retrieves all named rooms in facility.               | 1.0.0    |
+| lcz_room     | Retrieves all named rooms in Light Containment Zone. | 1.0.0    |
+| hcz_room     | Retrieves all named rooms in Heavy Containment Zone. | 1.0.0    |
+| ez_room      | Retrieves all named rooms in Entrance Zone.          | 1.0.0    |
+| surface_room | Retrieves all named rooms on the surface.            | 1.0.0    |
+
+## 🔌 Plugin
 Represents a plugin installed on the server.
-### Properties
-| Name    | Description            |
-| ------- | ---------------------- |
-| name    | Name of the plugin.    |
-| version | Version of the plugin. |
-### Providers
-| Name          | Description                                    |
-| ------------- | ---------------------------------------------- |
-| plugin        | Retrieves all installed plugins.               |
-## Enum
+
+**Properties**
+| Name    | Description            | Added in |
+| ------- | ---------------------- | -------- |
+| name    | Name of the plugin.    | 1.0.0    |
+| version | Version of the plugin. | 1.0.0    |
+
+**Providers**
+| Name           | Description                                    | Added in |
+| -------------- | ---------------------------------------------- | -------- |
+| plugin         | Retrieves all installed plugins.               | 1.0.0    |
+| enabled_plugin | Retrieves all enabled plugins.                 | 2.0.0    |
+| disable_plugin | Retrieves all disabled plugins.                | 2.0.0    |
+
+## 📄 Enum
 Enumerations define id values for different in-game objects.
-### Properties
-| Name  | Description       |
-| ----- | ----------------- |
-| id    | Numeric id value. |
-### Providers
-| Name   | Description                                      |
-| ------ | ------------------------------------------------ |
-| roleid | Contains ids of all playable characters/classes. |
-| itemid | Contains ids of all in-game items.               |
-## Range
+
+**Properties**
+| Name  | Description       | Added in |
+| ----- | ----------------- | -------- |
+| id    | Numeric id value. | 1.0.0    |
+
+**Providers**
+| Name   | Description                                      | Added in |
+| ------ | ------------------------------------------------ | -------- |
+| roleid | Contains ids of all playable characters/classes. | 1.0.0    |
+| itemid | Contains ids of all in-game items.               | 1.0.0    |
+
+## 🔢 Range
 Ranges are used to iterate over simple numbers.
-### Properties
-| Name | Description    |
-| ---- | -------------- |
-| i    | Numeric value. |
-### Providers
+
+**Properties**
+| Name | Description    | Added in |
+| ---- | -------------- | -------- |
+| i    | Numeric value. | 1.0.0    |
+
+**Providers**
+
 To create a range type a starting index followed by `..` and an ending index (ex. `-3..4`). The syntax is always equivalent to `from..to` concept so a range with higher start than end will decrease its value during iteration.
