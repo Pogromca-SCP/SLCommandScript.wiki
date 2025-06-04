@@ -1,70 +1,102 @@
 # Events
 Here's a complete list of all in-game events that can be handled with scripts. Name of the event is always provided in argument `0` which can be used in script. Most of events also provide additional arguments (they are listed below corresponding event names).
 
-## PlayerJoined
-1. New player's id number 
+**PlayerJoin**
+1. New player's id number
 2. New player's displayed nickname
 
-## PlayerLeft
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerJoined`.
+
+**PlayerLeave**
 1. Leaving player's id number
 2. Leaving player's displayed nickname
 
-## PlayerBanned
-1. Banned player's displayed nickname
-2. Provided ban reason
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerLeft`.
 
-## PlayerKicked
+**PlayerBan**
+1. Banned player's id number
+2. Banned player's displayed nickname
+3. Provided ban reason
+
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerBanned`.
+
+**PlayerKick**
 1. Kicked player's id number
 2. Kicked player's displayed nickname
 3. Provided kick reason
 
-## PlayerCheaterReport
-1. Reporter's id number
-2. Reporter's displayed nickname
-3. Cheater's id number
-4. Cheater's displayed nickname
-5. Provided reason
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerKicked`.
 
-## PlayerChangeRole
+**PlayerCheaterReport**
+1. Cheater's id number
+2. Cheater's displayed nickname
+3. Provided reason
+
+**PlayerChangeRole**
 1. Player's id number
 2. Player's displayed nickname
 3. Old role name
 4. New role name
 5. Change reason
 
-## PlayerPreauth
+**PlayerPreauth**
 1. New player's region.
 
-## PlayerGetGroup
+**PlayerGetGroup**
 1. Player's user id.
 2. Player's badge text.
 
-## PlayerReport
-1. Reporter's id number
-2. Reporter's displayed nickname
-3. Target player's id number
-4. Target player's displayed nickname
-5. Provided reason
+**PlayerReport**
+1. Target player's id number
+2. Target player's displayed nickname
+3. Provided reason
 
-## RagdollSpawn
+**RagdollSpawn**
 1. Player's id number 
 2. Player's displayed nickname
+3. Spawned ragdoll's role id `introduced in version 2.0.0`
 
-## PlayerMuted
+**PlayerMute**
 1. Issuer's id number
 2. Issuer's displayed nickname
 3. Muted player's id number
 4. Muted player's displayed nickname
+5. Is intercom mute boolean `introduced in version 2.0.0`
 
-## PlayerUnmuted
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerMuted`.
+
+**PlayerUnmute**
 1. Issuer's id number
 2. Issuer's displayed nickname
 3. Unmuted player's id number
 4. Unmuted player's displayed nickname
+5. Is intercom mute boolean `introduced in version 2.0.0`
 
-## PlayerCheckReservedSlot
-1. Player's user id.
-2. Has reserved slot boolean.
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerUnmuted`.
+
+**PlayerToggleNoclip** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is nocliplling boolean
+
+**PlayerChangeNickname** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Old nickname
+4. New nickname
+
+**PlayerValidateVisibility** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Target player's id number
+4. Target player's displayed nickname
+5. Is visible boolean
 
 ## PlayerDeath
 1. Killed player's id number 
@@ -571,3 +603,30 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 ## BanUpdated
 1. Ban id
 2. Ban type
+
+# Legacy Events
+Here's a complete list of all events which aren't supported in latest version.
+
+**PlayerCheaterReport**
+
+*available before version 2.0.0*
+1. Reporter's id number
+2. Reporter's displayed nickname
+3. Cheater's id number
+4. Cheater's displayed nickname
+5. Provided reason
+
+**PlayerReport**
+
+*available before version 2.0.0*
+1. Reporter's id number
+2. Reporter's displayed nickname
+3. Target player's id number
+4. Target player's displayed nickname
+5. Provided reason
+
+**PlayerCheckReservedSlot**
+
+*available before version 2.0.0*
+1. Player's user id.
+2. Has reserved slot boolean.
