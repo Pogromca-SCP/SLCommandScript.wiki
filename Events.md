@@ -607,26 +607,20 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 # Legacy Events
 Here's a complete list of all events which aren't supported in latest version.
 
-**PlayerCheaterReport**
-
-*available before version 2.0.0*
+**PlayerCheaterReport** `available before version 2.0.0`
 1. Reporter's id number
 2. Reporter's displayed nickname
 3. Cheater's id number
 4. Cheater's displayed nickname
 5. Provided reason
 
-**PlayerReport**
-
-*available before version 2.0.0*
+**PlayerReport** `available before version 2.0.0`
 1. Reporter's id number
 2. Reporter's displayed nickname
 3. Target player's id number
 4. Target player's displayed nickname
 5. Provided reason
 
-**PlayerCheckReservedSlot**
-
-*available before version 2.0.0*
+**PlayerCheckReservedSlot** `available before version 2.0.0`
 1. Player's user id.
 2. Has reserved slot boolean.
