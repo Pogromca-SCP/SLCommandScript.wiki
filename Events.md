@@ -98,13 +98,13 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 4. Target player's displayed nickname
 5. Is visible boolean
 
-## PlayerDeath
+**PlayerDeath**
 1. Killed player's id number 
 2. Killed player's displayed nickname
 3. Attacker's id number (only when player was killed by other player)
 4. Attacker's displayed nickname (only when player was killed by other player)
 
-## PlayerChangeSpectator
+**PlayerChangeSpectator**
 1. Spectator's id number 
 2. Spectator's displayed nickname
 3. New target's id number 
@@ -112,104 +112,133 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 5. Previous target's id number (only when spectator was spectating someone already)
 6. Previous target's displayed nickname (only when spectator was spectating someone already)
 
-## PlayerEscape
+**PlayerEscape**
 1. Player's id number 
 2. Player's displayed nickname
 3. New role name
+4. Escape scenario type name `introduced in version 2.0.0`
 
-## PlayerHandcuff
-1. Player's id number 
-2. Player's displayed nickname
-3. Handcuffed player's id number 
-4. Handcuffed player's displayed nickname
-
-## PlayerRemoveHandcuffs
-1. Player's id number 
-2. Player's displayed nickname
-3. Handcuffed player's id number 
-4. Handcuffed player's displayed nickname
-
-## PlayerDamage
+**PlayerDamage**
 1. Player's id number 
 2. Player's displayed nickname
 3. Attacker's id number (only when player is damaged by other player)
 4. Attacker's displayed nickname (only when player is damaged by other player)
 
-## PlayerReceiveEffect
+**PlayerUpdateEffect**
 1. Player's id number 
 2. Player's displayed nickname
 3. Effect class (positive, negative etc.)
 4. Effect intensity
 5. Effect duration
 
-## PlayerSpawn
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerReceiveEffect`.
+
+**PlayerSpawn**
 1. Player's id number 
 2. Player's displayed nickname
 3. Role name
+4. Spawn point was used boolean `introduced in version 2.0.0`
 
-## PlayerEnterPocketDimension
+**PlayerEnterPocketDimension**
 1. Player's id number 
 2. Player's displayed nickname
 
-## PlayerExitPocketDimension
+**PlayerExitPocketDimension**
 1. Player's id number 
 2. Player's displayed nickname
 3. Is successful boolean
 
-## PlayerActivateGenerator
+**PlayerHandcuff**
+1. Player's id number 
+2. Player's displayed nickname
+3. Handcuffed player's id number 
+4. Handcuffed player's displayed nickname
+
+**PlayerRemoveHandcuffs**
+1. Player's id number 
+2. Player's displayed nickname
+3. Handcuffed player's id number 
+4. Handcuffed player's displayed nickname
+
+**PlayerActivateGenerator**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerUsingIntercom
+**PlayerUseIntercom**
 1. Player's id number
 2. Player's displayed nickname
 3. Intercom state
 
-## PlayerCloseGenerator
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerUsingIntercom`.
+
+**PlayerCloseGenerator**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerDamagedShootingTarget
-1. Player's id number
-2. Player's displayed nickname
-3. Damage amount
-
-## PlayerDamagedWindow
-1. Player's id number
-2. Player's displayed nickname
-3. Damage amount
-
-## PlayerDeactivatedGenerator
+**PlayerDamageShootingTarget**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerOpenGenerator
+**PlayerDamageWindow**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerInteractShootingTarget
+**PlayerDeactivateGenerator**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerInteractLocker
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerDeactivatedGenerator`.
+
+**PlayerOpenGenerator**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerInteractElevator
+**PlayerInteractShootingTarget**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerUnlockGenerator
+**PlayerInteractLocker**
+1. Player's id number
+2. Player's displayed nickname
+3. Can open boolean `introduced in version 2.0.0`
+
+**PlayerInteractElevator**
+1. Player's id number
+2. Player's displayed nickname
+3. Elevator sequence state name `introduced in version 2.0.0`
+4. Elevator going up boolean `introduced in version 2.0.0`
+
+**PlayerUnlockGenerator**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerInteractDoor
+**PlayerInteractDoor**
+1. Player's id number
+2. Player's displayed nickname
+3. Door name `introduced in version 2.0.0`
+4. Can open boolean `introduced in version 2.0.0`
+
+**PlayerInteractGenerator**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerInteractGenerator
+**PlayerInteractToy** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
+3. Can search boolean
+
+**PlayerSearchToy** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Can search boolean
+
+**PlayerSearchToyAbort** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Can search boolean
 
 ## PlayerAimWeapon
 1. Is aiming boolean
@@ -624,3 +653,13 @@ Here's a complete list of all events which aren't supported in latest version.
 **PlayerCheckReservedSlot** `available before version 2.0.0`
 1. Player's user id.
 2. Has reserved slot boolean.
+
+**PlayerDamagedShootingTarget** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Damage amount
+
+**PlayerDamagedWindow** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Damage amount
