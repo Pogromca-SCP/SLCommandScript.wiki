@@ -3,7 +3,7 @@ In this section you will learn how to install and configure SLCS plugin and how 
 
 ## ⌨️ Plugin installation
 > [!WARNING]
-> This guide section was written for Northwood Plugin API version of the plugin. For Lab API version follow the official [installation guide](https://github.com/northwood-studios/LabAPI/wiki/Installing-Plugins).
+> This section was written for Northwood Plugin API version of the plugin. For Lab API version follow the official [installation guide](https://github.com/northwood-studios/LabAPI/wiki/Installing-Plugins).
 
 Plugin can be installed automatically or manually. Automatic installation is recommended since it's easier and faster than the manual approach.
 
