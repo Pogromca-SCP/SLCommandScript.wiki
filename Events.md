@@ -240,183 +240,241 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 2. Player's displayed nickname
 3. Can search boolean
 
-## PlayerAimWeapon
-1. Is aiming boolean
-2. Item type name
-3. Player's id number
-4. Player's displayed nickname
-
-## PlayerDryfireWeapon
-1. Item type name
-2. Player's id number
-3. Player's displayed nickname
-
-## PlayerReloadWeapon
-1. Item type name
-2. Player's id number
-3. Player's displayed nickname
-
-## PlayerShotWeapon
-1. Item type name
-2. Player's id number
-3. Player's displayed nickname
-
-## PlayerUnloadWeapon
-1. Item type name
-2. Player's id number
-3. Player's displayed nickname
-
-## PlayerCancelUsingItem
-1. Item type name
-2. Player's id number
-3. Player's displayed nickname
-
-## PlayerChangeItem
+**PlayerAimWeapon** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
+3. Item type name
+4. Is aiming boolean
 
-## PlayerDropAmmo
+**PlayerDryfireWeapon** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerReloadWeapon** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerShootWeapon** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerUnloadWeapon** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerToggleWeaponFlashlight** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. New flashlight state boolean
+
+**PlayerCancelUsingItem** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerChangeItem**
+1. Player's id number
+2. Player's displayed nickname
+3. Old item type name (can be empty) `introduced in version 2.0.0`
+4. New item type name (can be empty) `introduced in version 2.0.0`
+
+**PlayerDropAmmo**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 4. Amount of dropped ammo
 
-## PlayerDropItem
+**PlayerDropItem**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerDroppedAmmo
-1. Player's id number
-2. Player's displayed nickname
-3. Item type name
-4. Amount of dropped ammo
-
-## PlayerDropedpItem
+**PlayerPickupItem** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerPickupAmmo
+**PlayerPickupAmmo**
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Amount of picked ammo `introduced in version 2.0.0`
+
+**PlayerPickupArmor**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerPickupArmor
+**PlayerPickupScp330**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerPickupScp330
+**PlayerSearchPickup**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerSearchPickup
+**PlayerSearchAmmo** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerSearchedPickup
+**PlayerSearchArmor** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerThrowItem
+**PlayerThrowItem**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerToggleFlashlight
+**PlayerToggleFlashlight**
 1. Player's id number
 2. Player's displayed nickname
 3. Is toggled boolean
 
-## PlayerUsedItem
+**PlayerUseItem**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerUseHotkey
-1. Player's id number
-2. Player's displayed nickname
-3. Action name
-
-## PlayerUseItem
-1. Player's id number
-2. Player's displayed nickname
-3. Item type name
-
-## PlayerInteractScp330
+**PlayerInteractScp330**
 1. Player's id number
 2. Player's displayed nickname
 
-## PlayerThrowProjectile
+**PlayerThrowProjectile**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 
-## PlayerPreCoinFlip
-1. Player's id number
-2. Player's displayed nickname
-
-## PlayerCoinFlip
+**PlayerCoinFlip**
 1. Player's id number
 2. Player's displayed nickname
 3. Is tails boolean
 
-## PlayerChangeRadioRange
+**PlayerReceiveLoadout**
+1. Player's id number
+2. Player's displayed nickname
+3. Inventory reset boolean
+
+**PlayerChangeRadioRange**
 1. Player's id number
 2. Player's displayed nickname
 3. Selected radio range level
 
-## PlayerRadioToggle
-1. New state boolean
-2. Player's id number
-3. Player's displayed nickname
+**PlayerToggleRadio** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. New state boolean
 
-## PlayerUsingRadio
+**PlayerUseRadio**
+1. Player's id number
+2. Player's displayed nickname
+3. Battery drainage `introduced in version 2.0.0`
+
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `PlayerUsingRadio`.
+
+**LczDecontaminationStart**
+
+**LczDecontaminationAnnouncement**
+1. Phase announcement id number
+
+**MapGenerate**
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `MapGenerated`.
+
+**ItemSpawn**
+1. Item type name
+
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `ItemSpawned`.
+
+**CreatePickup** `introduced in version 2.0.0`
+1. Pickup type name
+
+**DestroyPickup** `introduced in version 2.0.0`
+1. Pickup type name
+
+**GeneratorActivate**
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `GeneratorActivated`.
+
+**PlaceBlood**
 1. Player's id number
 2. Player's displayed nickname
 
-## LczDecontaminationStart
+**PlaceBulletHole**
+1. Player's id number `introduced in version 2.0.0`
+2. Player's displayed nickname `introduced in version 2.0.0`
+3. Decal type name `introduced in version 2.0.0`
 
-## LczDecontaminationAnnouncement
-1. Announcement id number
+**PlayerEnterHazard** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is hazard active boolean
 
-## MapGenerated
+**PlayerLeaveHazard** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is hazard active boolean
 
-## GrenadeExploded
-1. Item type name
-
-## ItemSpawned
-1. Item type name
-
-## GeneratorActivated
-
-## PlaceBlood
+**PlayerIdleTesla** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
 
-## PlaceBulletHole
+**PlayerTriggerTesla** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
 
-## RoundEnd
+**PlayerUnlockWarhead** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**CassieAnnouncement** `introduced in version 2.0.0`
+1. Is custom announcement boolean
+2. Make hold boolean
+3. Make noise boolean
+4. Announcement words
+
+**ExplosionSpawn** `introduced in version 2.0.0`
+1. Explosion type name
+2. Player's id number (only when explosion is caused by player)
+3. Player's displayed nickname (only when explosion is caused by player)
+
+**ProjectileExplode** `introduced in version 2.0.0`
+1. Projectile type name
+2. Player's id number (only when explosion is caused by player)
+3. Player's displayed nickname (only when explosion is caused by player)
+
+**AdminChat** `introduced in version 2.0.0`
+
+**RoundEnd**
 1. Leading team name
+2. Show summary boolean `introduced in version 2.0.0`
 
-## RoundRestart
+**RoundRestart**
 
-## RoundStart
+**RoundStart**
 
-## WaitingForPlayers
+**WaitingForPlayers**
 
-## TeamRespawnSelected
+**TeamRespawnSelection**
 1. Spawned team name
 
-## TeamRespawn
-1. Spawned team name
-2. Next wave max size
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `TeamRespawnSelected`.
 
-## RoundEndConditionsCheck
+**TeamRespawn**
+1. Spawned team name
+2. Wave size
 
 ## WarheadStart
 1. Player's id number
@@ -663,3 +721,74 @@ Here's a complete list of all events which aren't supported in latest version.
 1. Player's id number
 2. Player's displayed nickname
 3. Damage amount
+
+**PlayerAimWeapon** `available before version 2.0.0`
+1. Is aiming boolean
+2. Item type name
+3. Player's id number
+4. Player's displayed nickname
+
+**PlayerDryfireWeapon** `available before version 2.0.0`
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+**PlayerReloadWeapon** `available before version 2.0.0`
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+**PlayerShotWeapon** `available before version 2.0.0`
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+**PlayerUnloadWeapon** `available before version 2.0.0`
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+**PlayerCancelUsingItem** `available before version 2.0.0`
+1. Item type name
+2. Player's id number
+3. Player's displayed nickname
+
+**PlayerDroppedAmmo** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Amount of dropped ammo
+
+**PlayerDropedpItem** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerSearchedPickup** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerUsedItem** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerUseHotkey** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Action name
+
+**PlayerPreCoinFlip** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerRadioToggle** `available before version 2.0.0`
+1. New state boolean
+2. Player's id number
+3. Player's displayed nickname
+
+**GrenadeExploded** `available before version 2.0.0`
+1. Item type name
+
+**RoundEndConditionsCheck** `available before version 2.0.0`
