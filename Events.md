@@ -476,218 +476,266 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 1. Spawned team name
 2. Wave size
 
-## WarheadStart
+**WarheadStart**
 1. Player's id number
 2. Player's displayed nickname
 
-## WarheadStop
+**WarheadStop**
 1. Player's id number
 2. Player's displayed nickname
 
-## WarheadDetonation
+**WarheadDetonation**
+1. Player's id number `introduced in version 2.0.0`
+2. Player's displayed nickname `introduced in version 2.0.0`
 
-## PlayerGameConsoleCommand
+**ExecuteCommand** `introduced in version 2.0.0`
+1. Command name
+2. Command sender's id number (when RA or client console is used)
+3. Command sender's displayed nickname (when RA or client console is used)
+
+**CassieQueueScpTermination** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
-3. Executed command
+3. Scp role type name
+4. Announcement words
 
-## RemoteAdminCommand
-1. Executed commmand
-
-## ConsoleCommand
-1. Executed command
-
-## RemoteAdminCommandExecuted
-1. Executed command
-
-## PlayerGameConsoleCommandExecuted
-1. Player's id number
-2. Player's displayed nickname
-3. Executed command
-
-## ConsoleCommandExecuted
-1. Executed command
-
-## CassieAnnouncesScpTermination
-1. Player role name
-2. CASSIE announcement
-
-## Scp914Activate
+**Scp914Activate**
 1. Player's id number
 2. Player's displayed nickname
 3. Selected knob setting
 
-## Scp914KnobChange
+**Scp914KnobChange**
 1. Player's id number
 2. Player's displayed nickname
 3. Selected knob setting
 
-## Scp914UpgradeInventory
+**Scp914InventoryItemUpgrade**
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
 4. Selected knob setting
 
-## Scp914UpgradePickup
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp914UpgradeInventory`.
+
+**Scp914PickupUpgrade**
 1. Item type name
 2. Selected knob setting
 
-## Scp914PickupUpgraded
-1. Item type name
-2. Selected knob setting
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp914UpgradePickup`.
 
-## Scp914InventoryItemUpgraded
-1. Player's id number
-2. Player's displayed nickname
-3. Item type name
-4. Selected knob setting
-
-## Scp914ProcessPlayer
+**Scp914ProcessPlayer**
 1. Player's id number
 2. Player's displayed nickname
 3. Selected knob setting
 
-## Scp106Stalking
+**Scp106Stalk**
 1. Player's id number
 2. Player's displayed nickname
+3. Is stalk active boolean `introduced in version 2.0.0`
 
-## Scp106TeleportPlayer
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp106Stalking`.
+
+**Scp106Submerge** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is submerging boolean
+
+**Scp106VigorChange** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Old vigor value
+4. New vigor value
+
+**Scp106TeleportPlayer**
 1. Attacker's id number
 2. Attacker's displayed nickname
 3. Targeted player's id number
 4. Targeted player's displayed nickname
 
-## Scp173PlaySound
+**Scp106UseHunterAtlas** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp173BreakneckSpeeds
+**Scp173PlaySound**
 1. Player's id number
 2. Player's displayed nickname
+3. Sound id name `introduced in version 2.0.0`
 
-## Scp173NewObserver
+**Scp173BreakneckSpeeds**
+1. Player's id number
+2. Player's displayed nickname
+3. Is ability active boolean `introduced in version 2.0.0`
+
+**Scp173NewObserver**
 1. Attacker's id number
 2. Attacker's displayed nickname
 3. Targeted player's id number
 4. Targeted player's displayed nickname
 
-## Scp173SnapPlayer
+**Scp173RemoveObserver** `introduced in version 2.0.0`
 1. Attacker's id number
 2. Attacker's displayed nickname
 3. Targeted player's id number
 4. Targeted player's displayed nickname
 
-## Scp173CreateTantrum
+**Scp173CreateTantrum**
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp939CreateAmnesticCloud
+**Scp939CreateAmnesticCloud**
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp939Lunge
+**Scp939Lunge**
 1. Player's id number
 2. Player's displayed nickname
+3. Lunge state name `introduced in version 2.0.0`
 
-## Scp939Attack
+**Scp939Attack**
 1. Player's id number
 2. Player's displayed nickname
+3. Targeted player's id number `introduced in version 2.0.0`
+4. Targeted player's displayed nickname `introduced in version 2.0.0`
+5. Damage amount `introduced in version 2.0.0`
 
-## Scp079GainExperience
+**Scp079GainExperience**
 1. Player's id number
 2. Player's displayed nickname
 3. Exp amount
 4. Exp reason
 
-## Scp079LevelUpTier
+**Scp079LevelUpTier**
 1. Player's id number
 2. Player's displayed nickname
 3. New tier
 
-## Scp079UseTesla
+**Scp079UseTesla**
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp079LockdownRoom
-1. Player's id number
-2. Player's displayed nickname
-3. Room name
-
-## Scp079CancelRoomLockdown
+**Scp079LockdownRoom**
 1. Player's id number
 2. Player's displayed nickname
 3. Room name
 
-## Scp079LockDoor
+**Scp079CancelRoomLockdown**
 1. Player's id number
 2. Player's displayed nickname
+3. Room name
 
-## Scp079UnlockDoor
+**Scp079LockDoor**
 1. Player's id number
 2. Player's displayed nickname
+3. Door name `introduced in version 2.0.0`
 
-## Scp079BlackoutZone
+**Scp079UnlockDoor**
+1. Player's id number
+2. Player's displayed nickname
+3. Door name `introduced in version 2.0.0`
+
+**Scp079BlackoutZone**
 1. Player's id number
 2. Player's displayed nickname
 3. Zone name
 
-## Scp079BlackoutRoom
+**Scp079BlackoutRoom**
 1. Player's id number
 2. Player's displayed nickname
-3. Zone name
+3. Room name
 
-## Scp049ResurrectBody
+**Scp079ChangeCamera** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Camera label
+
+**Scp079Recontainment** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Room name
+
+**Scp049ResurrectBody**
 1. Player's id number
 2. Player's displayed nickname
 3. Resurrected player's id number
 4. Resurrected player's displayed nickname
 
-## Scp049StartResurrectingBody
+**Scp049UseDoctorsCall** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**Scp049UseSense** `introduced in version 2.0.0`
 1. Player's id number
 2. Player's displayed nickname
 3. Resurrected player's id number
 4. Resurrected player's displayed nickname
 
-## Scp096AddingTarget
+**Scp049_2ConsumeCorpse** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Ragdoll role type name
+
+**Scp049_2StartConsumingCorpse** `introduced in version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Ragdoll role type name
+
+**Scp096AddTarget**
 1. Player's id number
 2. Player's displayed nickname
 3. Targeted player's id number
 4. Targeted player's displayed nickname
 
-## Scp096Enraging
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp096AddingTarget`.
+
+**Scp096Enrage**
 1. Player's id number
 2. Player's displayed nickname
+3. Initial rage duration `introduced in version 2.0.0`
 
-## Scp096ChangeState
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp096Enraging`.
+
+**Scp096ChangeState**
 1. Player's id number
 2. Player's displayed nickname
 3. New rage state
 
-## Scp096Charging
+**Scp096Charge**
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp096PryingGate
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp096Charging`.
+
+**Scp096PryGate**
+1. Player's id number
+2. Player's displayed nickname
+3. Door name `introduced in version 2.0.0`
+
+> [!IMPORTANT]
+> Before version `2.0.0` this event was named `Scp096PryingGate`.
+
+**Scp096TryNotCry**
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp096TryNotCry
+**Scp096StartCrying**
 1. Player's id number
 2. Player's displayed nickname
 
-## Scp096StartCrying
-1. Player's id number
-2. Player's displayed nickname
-
-## BanIssued
+**BanIssued**
 1. Ban id
 2. Ban type
 
-## BanRevoked
+**BanRevoked**
 1. Ban id
 2. Ban type
 
-## BanUpdated
+**BanUpdated**
 1. Ban id
 2. Ban type
 
@@ -792,3 +840,51 @@ Here's a complete list of all events which aren't supported in latest version.
 1. Item type name
 
 **RoundEndConditionsCheck** `available before version 2.0.0`
+
+**PlayerGameConsoleCommand** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Executed command
+
+**RemoteAdminCommand** `available before version 2.0.0`
+1. Executed commmand
+
+**ConsoleCommand** `available before version 2.0.0`
+1. Executed command
+
+**RemoteAdminCommandExecuted** `available before version 2.0.0`
+1. Executed command
+
+**PlayerGameConsoleCommandExecuted** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Executed command
+
+**ConsoleCommandExecuted** `available before version 2.0.0`
+1. Executed command
+
+**CassieAnnouncesScpTermination** `available before version 2.0.0`
+1. Player role name
+2. CASSIE announcement
+
+**Scp914PickupUpgraded** `available before version 2.0.0`
+1. Item type name
+2. Selected knob setting
+
+**Scp914InventoryItemUpgraded** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+4. Selected knob setting
+
+**Scp173SnapPlayer** `available before version 2.0.0`
+1. Attacker's id number
+2. Attacker's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**Scp049StartResurrectingBody** `available before version 2.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Resurrected player's id number
+4. Resurrected player's displayed nickname
