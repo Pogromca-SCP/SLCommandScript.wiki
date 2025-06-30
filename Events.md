@@ -293,6 +293,7 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 1. Player's id number
 2. Player's displayed nickname
 3. Item type name
+4. Is item thrown boolean `introduced in version 2.1.0`
 
 **PlayerPickupItem** `introduced in version 2.0.0`
 1. Player's id number
@@ -410,6 +411,8 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 **PlaceBlood**
 1. Player's id number
 2. Player's displayed nickname
+3. Attacking player's id number `introduced in version 2.1.0`
+4. Attacking player's displayed nickname `introduced in version 2.1.0`
 
 **PlaceBulletHole**
 1. Player's id number `introduced in version 2.0.0`
@@ -475,6 +478,9 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 **TeamRespawn**
 1. Spawned team name
 2. Wave size
+
+**RoundEndingConditionsCheck** `introduced in version 2.1.0`
+1. Can round end boolean
 
 **WarheadStart**
 1. Player's id number
@@ -655,6 +661,11 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 1. Player's id number
 2. Player's displayed nickname
 3. Room name
+
+**Scp079Ping** `introduced in version 2.1.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Ping type
 
 **Scp049ResurrectBody**
 1. Player's id number
