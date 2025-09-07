@@ -117,6 +117,7 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 2. Player's displayed nickname
 3. New role name
 4. Escape scenario type name `introduced in version 2.0.0`
+5. Old role name `introduced in version 2.2.0`
 
 **PlayerDamage**
 1. Player's id number 
@@ -479,9 +480,6 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 1. Spawned team name
 2. Wave size
 
-**RoundEndingConditionsCheck** `introduced in version 2.1.0`
-1. Can round end boolean
-
 **WarheadStart**
 1. Player's id number
 2. Player's displayed nickname
@@ -662,11 +660,6 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 2. Player's displayed nickname
 3. Room name
 
-**Scp079Ping** `introduced in version 2.1.0`
-1. Player's id number
-2. Player's displayed nickname
-3. Ping type
-
 **Scp049ResurrectBody**
 1. Player's id number
 2. Player's displayed nickname
@@ -749,6 +742,182 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 **BanUpdated**
 1. Ban id
 2. Ban type
+
+**RoundEndingConditionsCheck** `introduced in version 2.1.0`
+1. Can round end boolean
+
+**Scp079Ping** `introduced in version 2.1.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Ping type
+
+**ObjectiveActivatedGeneratorComplete** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Faction name
+
+**ObjectiveComplete** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Faction name
+
+**ObjectiveDamagedScpComplete** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+5. Faction name
+
+**ObjectiveEscapedComplete** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Faction name
+4. Old role name
+5. New role name
+
+**ObjectiveKilledEnemyComplete** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+5. Faction name
+
+**ObjectivePickedScpItemComplete** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Faction name
+4. Item type name
+
+**PlayerChangeAttachments** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerChangeBadgeVisibility** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. New visibility boolean
+
+**PlayerDetectedByScp1344** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**PlayerInspectKeycard** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerInteractWarheadLever** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is warhead enabled boolean
+
+**PlayerJump** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerMovementStateChange** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Old state name
+4. New state name
+
+**PlayerProcessJailbirdMessage** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Processed message
+
+**PlayerRaPlayerListAddPlayer** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**PlayerReceiveAchievement** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Achievement id
+
+**PlayerRequestCustomRaInfo** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerRequestRaPlayerInfo** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**PlayerRequestRaPlayerList** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerRequestRaPlayersInfo** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerRoomChange** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerSendAttachmentsPrefs** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Item type name
+
+**PlayerSpinRevolver** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**PlayerToggleDisruptorFiringMode** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is single shot enabled boolean
+
+**PlayerZoneChange** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Old zone name
+4. New zone name
+
+**Scp127GainExperience** `introduced in version 2.2.0`
+1. Gained experience
+
+**Scp127LevelUp** `introduced in version 2.2.0`
+1. New tier level
+
+**Scp127Talk** `introduced in version 2.2.0`
+1. Voiceline name
+
+**Scp3114Dance** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Dance id
+
+**Scp3114Disguise** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**Scp3114Reveal** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is forced boolean
+
+**Scp3114StrangleAbort** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**Scp3114StrangleStart** `introduced in version 2.2.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**ServerElevatorSequenceChange** `introduced in version 2.2.0`
 
 # Legacy Events
 Here's a complete list of all events which aren't supported in latest version.
