@@ -919,6 +919,11 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 
 **ServerElevatorSequenceChange** `introduced in version 2.2.0`
 
+**Scp173Teleport** `introduced in version 2.3.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Is player allowed to teleport boolean
+
 # Legacy Events
 Here's a complete list of all events which aren't supported in latest version.
 
