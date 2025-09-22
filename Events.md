@@ -925,7 +925,7 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 3. Is player allowed to teleport boolean
 
 # Legacy Events
-Here's a complete list of all events which aren't supported in latest version.
+Here's a complete list of all events which are no longer supported in current versions.
 
 **PlayerCheaterReport** `available before version 2.0.0`
 1. Reporter's id number
