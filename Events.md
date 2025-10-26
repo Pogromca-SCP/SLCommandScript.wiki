@@ -924,6 +924,96 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 2. Player's displayed nickname
 3. Is player allowed to teleport boolean
 
+**BlastDoorChange** `introduced in version 2.4.0`
+1. New door state boolean
+
+**RoomLightChange** `introduced in version 2.4.0`
+1. Room name
+2. New lighst state boolean
+
+**RoomColorChange** `introduced in version 2.4.0`
+1. Room name
+2. New color hex value
+
+**DoorLockChange** `introduced in version 2.4.0`
+1. Door name
+2. Lock reason
+
+**CheckpointDoorSequenceChange** `introduced in version 2.4.0`
+1. Door name
+2. Sequence state
+
+**DoorDamage** `introduced in version 2.4.0`
+1. Door name
+2. Door damage type
+3. Damage value
+
+**DoorRepair** `introduced in version 2.4.0`
+1. Door name
+2. Door's remaining health
+
+**Scp939Focus** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Focus state boolean
+
+**Scp939MimickEnvironment** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Played sequence id
+
+**Scp049Attack** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**Scp049SenseLooseTarget** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number (only when target player exists)
+4. Targeted player's displayed nickname (only when target player exists)
+
+**Scp049SenseKillTarget** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**Scp173Snap** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**PlayerCheckHitmarker** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Targeted player's id number
+4. Targeted player's displayed nickname
+
+**PlayerSendHitmarker** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Hitmarker size value
+
+**HumeShieldBreak** `introduced in version 2.4.0`
+1. Player's id number
+2. Player's displayed nickname
+
+**FactionInfluenceChange** `introduced in version 2.4.0`
+1. Faction name
+2. Influence value
+
+**MilestoneAchievement** `introduced in version 2.4.0`
+1. Faction name
+2. Milestone index
+3. Milestone threshold value
+
+**DeadmanSequenceActivation** `introduced in version 2.4.0`
+
+**ServerShutdown** `introduced in version 2.4.0`
+
 # Legacy Events
 Here's a complete list of all events which are no longer supported in current versions.
 
