@@ -1014,6 +1014,25 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 
 **ServerShutdown** `introduced in version 2.4.0`
 
+**PlayerInspectItem** `introduced in version 3.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Inspected item type id
+
+**Scp1507ProcessMessage** `introduced in version 3.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Processed message
+
+**Scp1507Resurrect** `introduced in version 3.0.0`
+1. Player's id number
+2. Player's displayed nickname
+3. Killed player's id number
+4. Killed player's displayed nickname
+5. Revived player's id number
+6. Revived player's displayed nickname
+7. Revived player's new role id
+
 # Legacy Events
 Here's a complete list of all events which are no longer supported in current versions.
 
