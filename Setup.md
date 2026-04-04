@@ -127,9 +127,11 @@ Set this setting to false in order to disable event handling with scripts.
 
 **allowed_script_command_types**
 
-Defines allowed script command types (Console, Client or RemoteAdmin), set to 0 to disable all script commands.
+Defines allowed script command types (Console, Client or RemoteAdmin), set to None to disable all script commands.
 > [!IMPORTANT]
 > Before version `2.0.0` the `Client` command type was named `GameConsole`.
+> 
+> Before version `3.0.0` configuration used 0 to disable all script commands.
 
 **script_executions_limit**
 
