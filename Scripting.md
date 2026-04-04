@@ -128,6 +128,8 @@ bc 2 This makes broadcast
 bc Run my script #?
 bc 2 We're done
 ```
+> [!IMPORTANT]
+> Since version `3.0.0` you can also use `Any` and `None` scope names to restore default commands scope. `Any` scope will override all other provided scope names, `None` will be ignored if any other valid scope is provided.
 
 ### 🔢 Argument guards
 *introduced in version 2.0.0*
