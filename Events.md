@@ -1033,6 +1033,8 @@ Here's a complete list of all in-game events that can be handled with scripts. N
 6. Revived player's displayed nickname
 7. Revived player's new role id
 
+**PluginsEnabled** `introduced in version 3.1.0`
+
 # Legacy Events
 Here's a complete list of all events which are no longer supported in current versions.
 
